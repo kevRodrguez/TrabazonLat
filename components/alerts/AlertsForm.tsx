@@ -6,13 +6,18 @@ import { useAnonSession } from "@/hooks/useAnonSession";
 import { useT } from "@/lib/i18n/client";
 import { createClient } from "@/lib/supabase/client";
 import { REPORT_TYPES, type ReportType } from "@/lib/status";
+import type { AlertChannel } from "@/lib/database.types";
+import { PushCard } from "./PushCard";
+import { usePushDevice } from "./usePushDevice";
 
 export type CorridorOption = { id: string; slug: string; name: string; segments: { id: string; position: number; name: string }[] };
 
 type Sub = {
   id: string; corridor_id: string; segment_ids: string[] | null; types: ReportType[];
-  days_of_week: number[]; start_time: string; end_time: string; active: boolean; email: string;
+  days_of_week: number[]; start_time: string; end_time: string; active: boolean; email: string | null; channel: AlertChannel;
 };
+
+const CHANNELS: AlertChannel[] = ["email", "push", "both"];
 
 const DAY_ORDER = [1, 2, 3, 4, 5, 6, 0];
 const TYPE_COLOR: Record<ReportType, string> = {
@@ -23,6 +28,10 @@ const hhmm = (s: string) => s.slice(0, 5);
 export function AlertsForm({ corridors, initialCorridorId }: { corridors: CorridorOption[]; initialCorridorId: string }) {
   const { t } = useT();
   const { user, ready } = useAnonSession();
+  const push = usePushDevice(user);
+  const [channel, setChannel] = useState<AlertChannel>("email");
+  const wantsEmail = channel !== "push";
+  const wantsPush = channel !== "email";
   const [email, setEmail] = useState("");
   const [corridorId, setCorridorId] = useState(initialCorridorId);
   const [segIds, setSegIds] = useState<string[]>([]); // vacío = todos
@@ -40,7 +49,7 @@ export function AlertsForm({ corridors, initialCorridorId }: { corridors: Corrid
     if (!user) return;
     const { data } = await createClient()
       .from("alert_subscriptions")
-      .select("id, corridor_id, segment_ids, types, days_of_week, start_time, end_time, active, email")
+      .select("id, corridor_id, segment_ids, types, days_of_week, start_time, end_time, active, email, channel")
       .eq("user_id", user.id)
       .order("created_at", { ascending: false });
     setSubs((data ?? []) as Sub[]);
@@ -53,13 +62,21 @@ export function AlertsForm({ corridors, initialCorridorId }: { corridors: Corrid
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     setMsg(null);
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return setMsg({ ok: false, text: t("alerts.invalidEmail") });
+    if (wantsEmail && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return setMsg({ ok: false, text: t("alerts.invalidEmail") });
     if (!days.length) return setMsg({ ok: false, text: t("alerts.needDay") });
     if (!types.length) return setMsg({ ok: false, text: t("alerts.needType") });
     if (!user || !corridorId) return;
     setSaving(true);
+    if (wantsPush && push.state !== "on") {
+      // Mismo gesto del usuario: pedimos permiso y suscribimos este dispositivo antes de guardar.
+      const ok = push.state === "off" ? await push.enable().catch(() => false) : false;
+      if (!ok) {
+        setSaving(false);
+        return setMsg({ ok: false, text: t("alerts.needPush") });
+      }
+    }
     const { error } = await createClient().from("alert_subscriptions").insert({
-      user_id: user.id, email: email.trim(), corridor_id: corridorId,
+      user_id: user.id, email: wantsEmail ? email.trim() : null, channel, corridor_id: corridorId,
       segment_ids: segIds.length ? segIds : null, types, days_of_week: days,
       start_time: start, end_time: end,
     });
@@ -101,12 +118,27 @@ export function AlertsForm({ corridors, initialCorridorId }: { corridors: Corrid
         </div>
       </div>
 
+      <PushCard push={push} />
+
       <form onSubmit={submit} className="flex flex-col gap-5">
-        <label className="flex flex-col gap-1.5">
+        <div className="flex flex-col gap-2">
+          <span className={label}>{t("alerts.channel")}</span>
+          <div className="grid grid-cols-3 gap-2">
+            {CHANNELS.map((k) => (
+              <button key={k} type="button" aria-pressed={channel === k} onClick={() => setChannel(k)}
+                className="sticker-sm min-h-11 rounded-full px-2 text-sm font-semibold" style={chip(channel === k)}>
+                {t(`alerts.channels.${k}`)}
+              </button>
+            ))}
+          </div>
+          {wantsPush && push.state !== "on" && <p className="text-xs text-ink-soft">{t("alerts.pushHint")}</p>}
+        </div>
+
+        {wantsEmail && <label className="flex flex-col gap-1.5">
           <span className={label}>{t("alerts.email")}</span>
           <input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder={t("alerts.emailPlaceholder")}
             className="h-14 rounded-[18px] border-[2.5px] border-ink bg-white px-4 text-base" />
-        </label>
+        </label>}
 
         <label className="flex flex-col gap-1.5">
           <span className={label}>{t("alerts.corridor")}</span>
@@ -186,7 +218,7 @@ export function AlertsForm({ corridors, initialCorridorId }: { corridors: Corrid
               <div className="flex items-start justify-between gap-2">
                 <div className="min-w-0">
                   <p className="truncate font-bold">{c?.name} · {segs}</p>
-                  <p className="truncate text-sm text-ink-soft">{s.email}</p>
+                  <p className="truncate text-sm text-ink-soft">{[s.channel !== "email" && t("alerts.channels.push"), s.channel !== "push" && s.email].filter(Boolean).join(" · ")}</p>
                 </div>
                 <span className="sticker-sm rounded-full px-2.5 py-1 text-xs font-bold" style={{ background: s.active ? "#C8F23C" : "#CFC8BA" }}>
                   {s.active ? t("alerts.activeLabel") : t("alerts.paused")}

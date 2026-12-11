@@ -1,7 +1,7 @@
 {
   "back": "Back to dashboard",
   "title": "Notify me",
-  "intro": "We only email you when something is confirmed on your segments, on your days and in your time window.",
+  "intro": "We only notify you when something is confirmed on your segments, on your days and in your time window.",
   "email": "Your email",
   "emailPlaceholder": "you@example.com",
   "corridor": "Corridor",
@@ -9,8 +9,24 @@
   "all": "All",
   "pick": "Pick segments",
   "days": "Days",
-  "short": { "0": "S", "1": "M", "2": "T", "3": "W", "4": "T", "5": "F", "6": "S" },
-  "full": { "0": "Sunday", "1": "Monday", "2": "Tuesday", "3": "Wednesday", "4": "Thursday", "5": "Friday", "6": "Saturday" },
+  "short": {
+    "0": "S",
+    "1": "M",
+    "2": "T",
+    "3": "W",
+    "4": "T",
+    "5": "F",
+    "6": "S"
+  },
+  "full": {
+    "0": "Sunday",
+    "1": "Monday",
+    "2": "Tuesday",
+    "3": "Wednesday",
+    "4": "Thursday",
+    "5": "Friday",
+    "6": "Saturday"
+  },
   "schedule": "Time window",
   "from": "From",
   "to": "To",
@@ -30,5 +46,28 @@
   "delete": "Delete",
   "paused": "Paused",
   "activeLabel": "Active",
-  "allSegments": "All segments"
+  "allSegments": "All segments",
+  "channel": "How we notify you",
+  "channels": {
+    "email": "Email",
+    "push": "This phone",
+    "both": "Both"
+  },
+  "pushHint": "When you save, we'll ask permission to show notifications on this phone.",
+  "needPush": "Turn on notifications on this phone to get them here, or choose email.",
+  "push": {
+    "title": "Notifications on this phone",
+    "intro": "Get a notification even when Jammed isn't open.",
+    "enable": "Turn on notifications on this phone",
+    "enabling": "Turning on…",
+    "enabled": "Done, this phone will get your alerts.",
+    "on": "On for this phone.",
+    "disable": "Turn off here",
+    "test": "Send a test notification",
+    "testSent": "Sent: check your notifications.",
+    "denied": "You blocked notifications. Allow them for this site in your browser settings.",
+    "unsupported": "This browser doesn't support push notifications. Use email instead.",
+    "iosHelp": "On iPhone, notifications only work with the app installed: tap Share › Add to Home Screen, open Jammed from the icon and come back to this page.",
+    "error": "We couldn't finish that. Please try again."
+  }
 }

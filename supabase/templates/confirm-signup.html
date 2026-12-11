@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light only">
+  <meta name="supported-color-schemes" content="light only">
+  <title>Crea tu cuenta en Trabazón</title>
+</head>
+<body style="margin:0;padding:0;background-color:#F7F1E3;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Confirma tu correo y elige tu mascota.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F7F1E3" style="background-color:#F7F1E3;">
+<tr><td align="center" style="padding:28px 16px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:480px;font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;color:#1A1613;">
+
+    <!-- Marca -->
+    <tr><td style="padding:0 4px 16px;font-family:'Bricolage Grotesque',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:28px;line-height:32px;font-weight:800;letter-spacing:-0.5px;color:#1A1613;">Trabazón</td></tr>
+
+    <!-- Tarjeta -->
+    <tr><td bgcolor="#FFFFFF" style="background-color:#FFFFFF;border:3px solid #1A1613;border-bottom-width:8px;border-radius:24px;padding:28px 24px;">
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+        <td width="66" height="66" align="center" valign="middle" bgcolor="#C8F23C" aria-hidden="true" style="width:66px;height:66px;background-color:#C8F23C;border:3px solid #1A1613;border-radius:36px;font-family:Arial,sans-serif;font-size:24px;line-height:24px;font-weight:700;color:#1A1613;">•‿•</td>
+      </tr></table>
+      <h1 style="margin:20px 0 12px;font-family:'Bricolage Grotesque',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;line-height:35px;font-weight:800;letter-spacing:-0.6px;color:#1A1613;">Ya casi eres parte de la carretera</h1>
+      <p style="margin:0 0 24px;font-size:16px;line-height:24px;color:#1A1613;">Solo falta confirmar que <strong style="overflow-wrap:anywhere;word-break:break-word;">{{ .Email }}</strong> es tu correo. Confírmalo, elige tu mascota y tu usuario, y empieza a ganar Chorritos cuando la comunidad confirme tus reportes.</p>
+
+      <!-- Botón -->
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+        <td align="center" bgcolor="#6B3DF5" style="background-color:#6B3DF5;border:3px solid #1A1613;border-bottom-width:7px;border-radius:999px;">
+          <a href="{{ .RedirectTo }}&amp;token_hash={{ .TokenHash }}&amp;type=email" target="_blank" style="display:block;padding:15px 20px;font-size:17px;line-height:22px;font-weight:700;color:#FFFFFF;text-decoration:none;">Crear mi cuenta</a>
+        </td>
+      </tr></table>
+      <p style="margin:20px 0 0;font-size:14px;line-height:21px;color:#5A5249;">El enlace sirve una sola vez y caduca pronto. Si ya no funciona, pide otro desde la app.</p>
+    </td></tr>
+
+    <!-- Franja de carretera: los 5 estados -->
+    <tr><td style="padding:24px 4px 20px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" aria-hidden="true"><tr>
+        <td height="8" bgcolor="#2BC46B" style="height:8px;font-size:0;line-height:0;">&nbsp;</td>
+        <td height="8" bgcolor="#FFC53D" style="height:8px;font-size:0;line-height:0;">&nbsp;</td>
+        <td height="8" bgcolor="#FF6B2C" style="height:8px;font-size:0;line-height:0;">&nbsp;</td>
+        <td height="8" bgcolor="#FF3B4E" style="height:8px;font-size:0;line-height:0;">&nbsp;</td>
+        <td height="8" bgcolor="#CFC8BA" style="height:8px;font-size:0;line-height:0;">&nbsp;</td>
+      </tr></table>
+    </td></tr>
+
+    <!-- Pie -->
+    <tr><td style="padding:0 4px;font-size:13px;line-height:20px;color:#5A5249;">
+      <p style="margin:0 0 10px;">¿No pediste crear una cuenta? Ignora este correo y no pasará nada.</p>
+      <p style="margin:0 0 10px;font-weight:700;color:#1A1613;">Nunca reportes manejando.</p>
+      <p style="margin:0 0 14px;font-size:12px;line-height:18px;word-break:break-all;">¿No abre el botón? Copia este enlace:<br><a href="{{ .RedirectTo }}&amp;token_hash={{ .TokenHash }}&amp;type=email" style="color:#6B3DF5;">{{ .RedirectTo }}&amp;token_hash={{ .TokenHash }}&amp;type=email</a></p>
+      <p style="margin:0;">La carretera en vivo, contada por quien la maneja.</p>
+    </td></tr>
+  </table>
+</td></tr>
+</table>
+</body>
+</html>

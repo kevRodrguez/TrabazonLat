@@ -1,7 +1,7 @@
 {
   "back": "Volver al tablero",
   "title": "Avísame",
-  "intro": "Te escribimos solo cuando algo se confirma en tus tramos, en tus días y en tu horario.",
+  "intro": "Te avisamos solo cuando algo se confirma en tus tramos, en tus días y en tu horario.",
   "email": "Tu correo",
   "emailPlaceholder": "tucorreo@ejemplo.com",
   "corridor": "Corredor",
@@ -9,8 +9,24 @@
   "all": "Todos",
   "pick": "Elegir tramos",
   "days": "Días",
-  "short": { "0": "D", "1": "L", "2": "M", "3": "M", "4": "J", "5": "V", "6": "S" },
-  "full": { "0": "Domingo", "1": "Lunes", "2": "Martes", "3": "Miércoles", "4": "Jueves", "5": "Viernes", "6": "Sábado" },
+  "short": {
+    "0": "D",
+    "1": "L",
+    "2": "M",
+    "3": "M",
+    "4": "J",
+    "5": "V",
+    "6": "S"
+  },
+  "full": {
+    "0": "Domingo",
+    "1": "Lunes",
+    "2": "Martes",
+    "3": "Miércoles",
+    "4": "Jueves",
+    "5": "Viernes",
+    "6": "Sábado"
+  },
   "schedule": "Horario",
   "from": "Desde",
   "to": "Hasta",
@@ -30,5 +46,28 @@
   "delete": "Borrar",
   "paused": "En pausa",
   "activeLabel": "Activa",
-  "allSegments": "Todos los tramos"
+  "allSegments": "Todos los tramos",
+  "channel": "Cómo te avisamos",
+  "channels": {
+    "email": "Correo",
+    "push": "Este celular",
+    "both": "Ambos"
+  },
+  "pushHint": "Al activar te pediremos permiso para mostrar notificaciones en este celular.",
+  "needPush": "Activa los avisos en este celular para recibirlos aquí, o elige correo.",
+  "push": {
+    "title": "Avisos en este celular",
+    "intro": "Te llega una notificación aunque no tengas Trabazón abierto.",
+    "enable": "Activar avisos en este celular",
+    "enabling": "Activando…",
+    "enabled": "Listo, este celular recibirá tus avisos.",
+    "on": "Activos en este celular.",
+    "disable": "Desactivar aquí",
+    "test": "Enviar aviso de prueba",
+    "testSent": "Enviado: revisa tus notificaciones.",
+    "denied": "Bloqueaste las notificaciones. Actívalas para este sitio en los ajustes del navegador.",
+    "unsupported": "Este navegador no admite avisos push. Usa el correo.",
+    "iosHelp": "En iPhone los avisos solo funcionan con la app instalada: toca Compartir › Agregar a pantalla de inicio, abre Trabazón desde el ícono y vuelve a esta página.",
+    "error": "No pudimos completar la acción. Intenta de nuevo."
+  }
 }

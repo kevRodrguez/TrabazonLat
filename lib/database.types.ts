@@ -5,6 +5,7 @@ export type Json = string | number | boolean | null | { [key: string]: Json | un
 type ReportType = Database["public"]["Enums"]["report_type"];
 type SegmentStatus = Database["public"]["Enums"]["segment_status"];
 type Confidence = Database["public"]["Enums"]["confidence_level"];
+export type AlertChannel = "email" | "push" | "both";
 export type RoadRequestKind = "ciudad" | "carretera" | "tramo";
 export type RoadRequestStatus = "abierta" | "en_evaluacion" | "planificada" | "implementada" | "descartada";
 
@@ -22,12 +23,18 @@ export type Database = {
         ];
       };
       alert_subscriptions: {
-        Row: { active: boolean; corridor_id: string; created_at: string; days_of_week: number[]; email: string; end_time: string; id: string; segment_ids: string[] | null; start_time: string; types: ReportType[]; user_id: string };
-        Insert: { active?: boolean; corridor_id: string; created_at?: string; days_of_week?: number[]; email: string; end_time?: string; id?: string; segment_ids?: string[] | null; start_time?: string; types?: ReportType[]; user_id?: string };
-        Update: { active?: boolean; corridor_id?: string; created_at?: string; days_of_week?: number[]; email?: string; end_time?: string; id?: string; segment_ids?: string[] | null; start_time?: string; types?: ReportType[]; user_id?: string };
+        Row: { active: boolean; channel: AlertChannel; corridor_id: string; created_at: string; days_of_week: number[]; email: string | null; end_time: string; id: string; segment_ids: string[] | null; start_time: string; types: ReportType[]; user_id: string };
+        Insert: { active?: boolean; channel?: AlertChannel; corridor_id: string; created_at?: string; days_of_week?: number[]; email?: string | null; end_time?: string; id?: string; segment_ids?: string[] | null; start_time?: string; types?: ReportType[]; user_id?: string };
+        Update: { active?: boolean; channel?: AlertChannel; corridor_id?: string; created_at?: string; days_of_week?: number[]; email?: string | null; end_time?: string; id?: string; segment_ids?: string[] | null; start_time?: string; types?: ReportType[]; user_id?: string };
         Relationships: [
           { foreignKeyName: "alert_subscriptions_corridor_id_fkey"; columns: ["corridor_id"]; isOneToOne: false; referencedRelation: "corridors"; referencedColumns: ["id"] },
         ];
+      };
+      push_subscriptions: {
+        Row: { auth: string; created_at: string; endpoint: string; id: string; p256dh: string; user_agent: string | null; user_id: string };
+        Insert: { auth: string; created_at?: string; endpoint: string; id?: string; p256dh: string; user_agent?: string | null; user_id?: string };
+        Update: { auth?: string; created_at?: string; endpoint?: string; id?: string; p256dh?: string; user_agent?: string | null; user_id?: string };
+        Relationships: [];
       };
       corridors: {
         Row: { description: string | null; id: string; is_active: boolean; is_sample: boolean; name: string; region_id: string; slug: string };

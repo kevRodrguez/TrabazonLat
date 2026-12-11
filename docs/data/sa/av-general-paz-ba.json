@@ -1,0 +1,162 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways highway=motorway name~'Avenida General Paz', calzada en un sentido, grafo dirigido + Dijkstra); consultado 2026-12-11. Simplificado con Douglas-Peucker. Nombres de tramos según referencias populares aproximadas. ODbL.",
+ "corridor": "av-general-paz-ba",
+ "km": 10.5,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Av. Rivadavia – Villa Devoto",
+   "landmark": "Inicio en Versalles, sentido Panamericana",
+   "coords": [
+    [
+     -58.5301,
+     -34.62816
+    ],
+    [
+     -58.53047,
+     -34.62224
+    ],
+    [
+     -58.53084,
+     -34.61632
+    ],
+    [
+     -58.53081,
+     -34.61571
+    ],
+    [
+     -58.53061,
+     -34.61498
+    ],
+    [
+     -58.52816,
+     -34.60976
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Villa Devoto – Av. San Martín",
+   "landmark": "Paso por Villa Devoto",
+   "coords": [
+    [
+     -58.52816,
+     -34.60976
+    ],
+    [
+     -58.52614,
+     -34.60544
+    ],
+    [
+     -58.52411,
+     -34.60111
+    ],
+    [
+     -58.52268,
+     -34.59862
+    ],
+    [
+     -58.52116,
+     -34.59483
+    ],
+    [
+     -58.51994,
+     -34.59223
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Av. San Martín – Av. Constituyentes",
+   "landmark": "Villa Devoto hacia Constituyentes",
+   "coords": [
+    [
+     -58.51994,
+     -34.59223
+    ],
+    [
+     -58.51788,
+     -34.58785
+    ],
+    [
+     -58.51582,
+     -34.58346
+    ],
+    [
+     -58.51376,
+     -34.57908
+    ],
+    [
+     -58.51273,
+     -34.57688
+    ],
+    [
+     -58.5117,
+     -34.57469
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Constituyentes – Villa Pueyrredón",
+   "landmark": "Villa Pueyrredón",
+   "coords": [
+    [
+     -58.5117,
+     -34.57469
+    ],
+    [
+     -58.51095,
+     -34.5731
+    ],
+    [
+     -58.50959,
+     -34.56992
+    ],
+    [
+     -58.50798,
+     -34.56717
+    ],
+    [
+     -58.50684,
+     -34.5643
+    ],
+    [
+     -58.50348,
+     -34.55716
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Saavedra – Av. Cabildo",
+   "landmark": "Tramo final hacia Cabildo y Panamericana",
+   "coords": [
+    [
+     -58.50348,
+     -34.55716
+    ],
+    [
+     -58.5008,
+     -34.5515
+    ],
+    [
+     -58.49994,
+     -34.55025
+    ],
+    [
+     -58.49933,
+     -34.5497
+    ],
+    [
+     -58.49862,
+     -34.54922
+    ],
+    [
+     -58.48818,
+     -34.54453
+    ]
+   ]
+  }
+ ]
+}

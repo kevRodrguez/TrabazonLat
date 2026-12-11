@@ -116,7 +116,7 @@ export function VotesBoard({ corridors }: { corridors: VoteCorridor[] }) {
           </button>
         </div>
 
-        <div role="group" aria-label={t("votes.filterLabel")} className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-2">
+        <div role="group" aria-label={t("votes.filterLabel")} className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-2 [scrollbar-width:none]">
           {(["all", ...STATUSES] as const).map((s) => {
             const on = filter === s;
             const n = s === "all" ? requests?.length ?? 0 : counts.get(s) ?? 0;

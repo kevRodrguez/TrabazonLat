@@ -5,6 +5,7 @@ import { LanguageToggle } from "@/components/LanguageToggle";
 import { getT } from "@/lib/i18n/server";
 import { STATUSES, type SegmentStatus } from "@/lib/status";
 import type { CityCorridor } from "./data";
+import { MyRouteLink } from "@/components/my-route/MyRouteLink";
 import { CitySelect } from "./CitySelect";
 import { SupabaseLogo } from "./SupabaseLogo";
 import { SegmentStrip, type StripSegment } from "./SegmentStrip";
@@ -55,6 +56,7 @@ export async function Hero({ segments, hasChorros, activeCities }: { segments: S
             {t("landing.hero.ctaCities")}
           </Link>
         </div>
+        <MyRouteLink />
       </div>
       {hasChorros && (
         <div className="relative flex flex-col gap-2.5 rounded-[36px] bg-ink p-6 shadow-[0_8px_0_#000]">

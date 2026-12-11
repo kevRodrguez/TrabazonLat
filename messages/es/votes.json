@@ -15,7 +15,11 @@
     "implementada": "Implementada",
     "descartada": "Descartada"
   },
-  "kind": { "ciudad": "Ciudad", "carretera": "Carretera", "tramo": "Tramo" },
+  "kind": {
+    "ciudad": "Ciudad",
+    "carretera": "Carretera",
+    "tramo": "Tramo"
+  },
   "votes": "{n} votos",
   "oneVote": "1 voto",
   "vote": "Votar",
@@ -58,5 +62,8 @@
   "errorRequired": "Llena los campos obligatorios.",
   "errorShort": "Escribe al menos 2 letras en cada campo.",
   "errorSession": "Estamos preparando tu sesión. Intenta de nuevo en un segundo.",
-  "voteError": "No pudimos guardar tu voto. Intenta de nuevo."
+  "voteError": "No pudimos guardar tu voto. Intenta de nuevo.",
+  "propose": "Proponer",
+  "cityCta": "¿No está tu ciudad? Vota por ella",
+  "cityCtaBody": "Pide tu ciudad o tu carretera y suma votos."
 }

@@ -15,7 +15,11 @@
     "implementada": "Shipped",
     "descartada": "Declined"
   },
-  "kind": { "ciudad": "City", "carretera": "Road", "tramo": "Segment" },
+  "kind": {
+    "ciudad": "City",
+    "carretera": "Road",
+    "tramo": "Segment"
+  },
   "votes": "{n} votes",
   "oneVote": "1 vote",
   "vote": "Vote",
@@ -58,5 +62,8 @@
   "errorRequired": "Fill in the required fields.",
   "errorShort": "Type at least 2 letters in each field.",
   "errorSession": "We're setting up your session. Try again in a second.",
-  "voteError": "We couldn't save your vote. Try again."
+  "voteError": "We couldn't save your vote. Try again.",
+  "propose": "Suggest",
+  "cityCta": "Your city isn't here? Vote for it",
+  "cityCtaBody": "Request your city or road and rally votes."
 }

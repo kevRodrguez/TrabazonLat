@@ -5,6 +5,8 @@ export type Json = string | number | boolean | null | { [key: string]: Json | un
 type ReportType = Database["public"]["Enums"]["report_type"];
 type SegmentStatus = Database["public"]["Enums"]["segment_status"];
 type Confidence = Database["public"]["Enums"]["confidence_level"];
+export type RoadRequestKind = "ciudad" | "carretera" | "tramo";
+export type RoadRequestStatus = "abierta" | "en_evaluacion" | "planificada" | "implementada" | "descartada";
 
 export type Database = {
   __InternalSupabase: { PostgrestVersion: "17.1" };
@@ -40,6 +42,31 @@ export type Database = {
         Insert: { country: string; id?: string; name: string; timezone?: string };
         Update: { country?: string; id?: string; name?: string; timezone?: string };
         Relationships: [];
+      };
+      road_requests: {
+        Row: {
+          corridor_id: string | null; country: string; city: string; created_at: string; created_by: string | null; description: string | null;
+          id: string; kind: RoadRequestKind; road_name: string | null; status: RoadRequestStatus; vote_count: number;
+        };
+        Insert: {
+          corridor_id?: string | null; country: string; city: string; created_at?: string; created_by?: string | null; description?: string | null;
+          id?: string; kind: RoadRequestKind; road_name?: string | null; status?: RoadRequestStatus; vote_count?: number;
+        };
+        Update: {
+          corridor_id?: string | null; country?: string; city?: string; created_at?: string; created_by?: string | null; description?: string | null;
+          id?: string; kind?: RoadRequestKind; road_name?: string | null; status?: RoadRequestStatus; vote_count?: number;
+        };
+        Relationships: [
+          { foreignKeyName: "road_requests_corridor_id_fkey"; columns: ["corridor_id"]; isOneToOne: false; referencedRelation: "corridors"; referencedColumns: ["id"] },
+        ];
+      };
+      road_request_votes: {
+        Row: { created_at: string; request_id: string; user_id: string };
+        Insert: { created_at?: string; request_id: string; user_id?: string };
+        Update: { created_at?: string; request_id?: string; user_id?: string };
+        Relationships: [
+          { foreignKeyName: "road_request_votes_request_id_fkey"; columns: ["request_id"]; isOneToOne: false; referencedRelation: "road_requests"; referencedColumns: ["id"] },
+        ];
       };
       report_votes: {
         Row: { created_at: string; report_id: string; still_there: boolean; user_id: string };
@@ -87,6 +114,13 @@ export type Database = {
       };
     };
     Views: {
+      road_requests_ranked: {
+        Row: {
+          city: string; corridor_id: string | null; corridor_name: string | null; country: string; created_at: string; description: string | null;
+          id: string; kind: RoadRequestKind; mine: boolean; road_name: string | null; status: RoadRequestStatus; vote_count: number; voted_by_me: boolean;
+        };
+        Relationships: [];
+      };
       public_profiles: { Row: { avatar_id: number; username: string }; Relationships: [] };
       segment_leaderboard_weekly: { Row: { avatar_id: number; points: number; rank: number; segment_id: string; username: string }; Relationships: [] };
     };

@@ -53,6 +53,14 @@ export default async function CiudadesPage() {
           ))}
         </section>
       ))}
+      <Link href="/votar" className="sticker press flex min-h-[72px] items-center gap-3 rounded-3xl bg-lime p-3">
+        <Mascot status="sin_datos" size={56} title={t("common.status.sin_datos")} />
+        <span className="flex flex-1 flex-col">
+          <span className="display text-xl">{t("votes.cityCta")}</span>
+          <span className="text-sm font-semibold">{t("votes.cityCtaBody")}</span>
+        </span>
+        <span aria-hidden className="text-2xl font-extrabold">→</span>
+      </Link>
     </main>
   );
 }

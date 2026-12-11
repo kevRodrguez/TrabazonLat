@@ -4,9 +4,15 @@ import { NextResponse, type NextRequest } from "next/server";
 // Refresca la sesión de Supabase en cada petición (Next 16: proxy.ts reemplaza middleware.ts)
 export async function proxy(request: NextRequest) {
   let response = NextResponse.next({ request });
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  if (!url || !key) {
+    console.error("[trabazon] Faltan NEXT_PUBLIC_SUPABASE_URL o NEXT_PUBLIC_SUPABASE_ANON_KEY en el build: configúralas y vuelve a desplegar.");
+    return response;
+  }
   const supabase = createServerClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
+    url,
+    key,
     {
       cookies: {
         getAll: () => request.cookies.getAll(),
@@ -18,7 +24,11 @@ export async function proxy(request: NextRequest) {
       },
     },
   );
-  await supabase.auth.getUser();
+  try {
+    await supabase.auth.getUser();
+  } catch (e) {
+    console.error("[trabazon] No se pudo refrescar la sesión de Supabase", e);
+  }
   return response;
 }
 

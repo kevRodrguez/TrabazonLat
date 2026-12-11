@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
 import { I18nProvider } from "@/lib/i18n/client";
 import { getT } from "@/lib/i18n/server";
+import { CANONICAL_SITE_URL } from "@/lib/site-url";
 import "./globals.css";
 
 const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin"], weight: ["800"] });
@@ -10,7 +11,7 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin"], weight: ["40
 export async function generateMetadata(): Promise<Metadata> {
   const { t } = await getT();
   return {
-    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://trabazon.lat"),
+    metadataBase: new URL(CANONICAL_SITE_URL),
     title: { default: `${t("common.appName")} · ${t("common.tagline")}`, template: `%s · ${t("common.appName")}` },
     description: t("common.tagline"),
   };

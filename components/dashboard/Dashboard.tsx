@@ -11,6 +11,7 @@ import { useAnonSession } from "@/hooks/useAnonSession";
 import { useCorridorLive } from "@/hooks/useCorridorLive";
 import { useGeoSegment } from "@/hooks/useGeoSegment";
 import type { CorridorInfo, SegmentView } from "@/lib/corridor";
+import { CANONICAL_SITE_URL } from "@/lib/site-url";
 import { STATUS_COLOR, STATUS_RANK, type ReportType } from "@/lib/status";
 import { ReportSheet } from "./ReportSheet";
 import { SegmentReports } from "./SegmentReports";
@@ -105,7 +106,7 @@ export function Dashboard({ corridor, initialSegments, reportSegmentId }: { corr
   }
 
   async function share() {
-    const url = `${process.env.NEXT_PUBLIC_SITE_URL ?? window.location.origin}/c/${corridor.slug}`;
+    const url = `${CANONICAL_SITE_URL}/c/${corridor.slug}`;
     const lines = segments.map((s) => `${s.name}: ${t(`common.status.${s.status}`)}`);
     const title = t("dashboard.shareTitle", { corridor: corridor.name });
     const text = `${title}\n${lines.join("\n")}`;

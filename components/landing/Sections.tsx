@@ -32,7 +32,7 @@ export async function Header() {
   );
 }
 
-export async function Hero({ segments, hasChorros }: { segments: StripSegment[]; hasChorros: boolean }) {
+export async function Hero({ segments, hasChorros, activeCities }: { segments: StripSegment[]; hasChorros: boolean; activeCities: number }) {
   const { t } = await getT();
   return (
     <section id="inicio" className={`${WRAP} grid items-center gap-12 pb-16 pt-8 [grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr))]`}>
@@ -40,6 +40,13 @@ export async function Hero({ segments, hasChorros }: { segments: StripSegment[];
         <div className="self-start rounded-full border-[2.5px] border-ink bg-lime px-4 py-2 text-sm font-extrabold">{t("landing.hero.badge")}</div>
         <h1 className="display text-[clamp(44px,7vw,84px)] leading-[0.95] [text-wrap:balance]">{t("landing.hero.title")}</h1>
         <p className="max-w-[520px] text-[19px] leading-normal text-[#3A332C]">{t("landing.hero.subtitle")}</p>
+        <a href="#ciudades" className="sticker-sm flex items-center gap-3 self-start rounded-2xl bg-white px-4 py-3 no-underline">
+          <SupabaseLogo size={24} className="shrink-0" />
+          <span className="flex flex-col text-left">
+            <span className="text-[15px] font-extrabold leading-snug">{t("landing.hero.monitor")}</span>
+            <span className="text-sm font-bold text-purple">{t("landing.hero.monitorCount", { n: activeCities })} →</span>
+          </span>
+        </a>
         <div className="flex flex-wrap gap-3">
           <Link href="/c/los-chorros" className={`${CARD} press flex h-[60px] items-center rounded-[20px] bg-purple px-6 text-[19px] font-extrabold text-white`}>
             {t("landing.hero.ctaLive")}

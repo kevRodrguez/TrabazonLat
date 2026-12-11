@@ -1,8 +1,8 @@
 {
  "meta": {
-  "title": "Jammed · The road, live",
-  "description": "The road, live, told by the people driving it. Per-segment 3D status, two-tap reports and Chorritos.",
-  "ogTitle": "Jammed: the road, live",
+  "title": "Jammed · Your road, called out by the people driving it",
+  "description": "Your road, called out by the people driving it. Report in two taps and see live status for the most important highways in the 14 Supabase Builder Day cities.",
+  "ogTitle": "Jammed: your road, called out by the people driving it",
   "ogLocale": "en_US"
  },
  "nav": {
@@ -10,14 +10,16 @@
  },
  "hero": {
   "badge": "Born in Los Chorros, El Salvador",
-  "title": "The road, live, told by the people driving it.",
-  "subtitle": "See every segment's status in 3D, report what's happening in two taps and earn Chorritos when the community confirms your report.",
+  "title": "Your road, called out by the people driving it.",
+  "subtitle": "Report what you see in two taps and help others choose their route. See every stretch's status in 3D and earn Chorritos when the community confirms your report.",
   "ctaLive": "See Los Chorros live",
   "ctaCities": "Pick a city",
   "cardTitle": "Los Chorros, now",
   "live": "LIVE",
   "liveSample": "LIVE",
-  "demoTag": "SAMPLE"
+  "demoTag": "SAMPLE",
+  "monitor": "We monitor the most important highways in the 14 Supabase Builder Day cities",
+  "monitorCount": "{n} already live"
  },
  "how": {
   "title": "How it works",

@@ -1,8 +1,8 @@
 {
  "meta": {
-  "title": "Trabazón · La carretera en vivo",
-  "description": "La carretera en vivo, contada por quien la maneja. Estado por tramo en 3D, reportes en dos toques y Chorritos.",
-  "ogTitle": "Trabazón: la carretera en vivo",
+  "title": "Trabazón · Tu carretera, avisada por quienes la manejan",
+  "description": "Tu carretera, avisada por quienes la manejan. Reporta en dos toques y mira el estado en vivo de las carreteras más importantes de las 14 ciudades del Supabase Builder Day.",
+  "ogTitle": "Trabazón: tu carretera, avisada por quienes la manejan",
   "ogLocale": "es_SV"
  },
  "nav": {
@@ -10,14 +10,16 @@
  },
  "hero": {
   "badge": "Nace en Los Chorros, El Salvador",
-  "title": "La carretera en vivo, contada por quien la maneja.",
-  "subtitle": "Mira el estado de cada tramo en 3D, avisa lo que pasa en dos toques y gana Chorritos cuando la comunidad confirma tu reporte.",
+  "title": "Tu carretera, avisada por quienes la manejan.",
+  "subtitle": "Reporta lo que ves en dos toques y ayuda a otros a elegir su ruta. Mira el estado de cada tramo en 3D y gana Chorritos cuando la comunidad confirma tu reporte.",
   "ctaLive": "Ver Los Chorros en vivo",
   "ctaCities": "Elegir ciudad",
   "cardTitle": "Los Chorros, ahora",
   "live": "EN VIVO",
   "liveSample": "EN VIVO",
-  "demoTag": "EJEMPLO"
+  "demoTag": "EJEMPLO",
+  "monitor": "Monitoreamos las carreteras más importantes de las 14 ciudades del Supabase Builder Day",
+  "monitorCount": "{n} ya activas"
  },
  "how": {
   "title": "Así funciona",

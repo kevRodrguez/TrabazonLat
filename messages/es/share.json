@@ -1,0 +1,17 @@
+{
+  "live": "EN VIVO",
+  "updated": "actualizado {when}",
+  "emptyTitle": "Sé el primero en reportar",
+  "emptySub": "Nadie ha reportado todavía. Tu aviso ayuda a todos.",
+  "worst": "Lo peor ahora",
+  "domain": "trabazon.lat",
+  "landingTitle": "Tu carretera, avisada por quienes la manejan",
+  "landingSub": "Estado en vivo por tramos, reportado por la comunidad",
+  "citiesTitle": "Elige tu ciudad",
+  "citiesSub": "Carreteras en 14 ciudades, con estado en vivo",
+  "votesTitle": "Vota por la próxima ruta",
+  "votesSub": "Dinos qué carretera quieres ver en Trabazón",
+  "cityDescription": "{corridor}: {status} ahora. Estado en vivo por tramos, reportado por la comunidad.",
+  "hoursAgo": "hace {n} h",
+  "daysAgo": "hace {n} d"
+}

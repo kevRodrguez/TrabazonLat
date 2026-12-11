@@ -1,0 +1,230 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways highway=motorway name~'Marginal Pinheiros', calzada en un sentido, grafo dirigido + Dijkstra); consultado 2026-12-11. Simplificado con Douglas-Peucker. Nombres de tramos según referencias populares aproximadas. ODbL.",
+ "corridor": "marginal-pinheiros-sp",
+ "km": 11.3,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Santo Amaro – Ponte Estaiada",
+   "landmark": "Inicio en Chácara Santo Antônio, sentido Ponte do Jaguaré",
+   "coords": [
+    [
+     -46.71053,
+     -23.62637
+    ],
+    [
+     -46.70983,
+     -23.62585
+    ],
+    [
+     -46.70861,
+     -23.62522
+    ],
+    [
+     -46.70457,
+     -23.62386
+    ],
+    [
+     -46.70302,
+     -23.62307
+    ],
+    [
+     -46.70187,
+     -23.62215
+    ],
+    [
+     -46.70122,
+     -23.62139
+    ],
+    [
+     -46.70062,
+     -23.62043
+    ],
+    [
+     -46.70002,
+     -23.61895
+    ],
+    [
+     -46.69838,
+     -23.61144
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Ponte Estaiada – Vila Olímpia",
+   "landmark": "Brooklin, altura de la Ponte Octávio Frias de Oliveira",
+   "coords": [
+    [
+     -46.69838,
+     -23.61144
+    ],
+    [
+     -46.69727,
+     -23.60664
+    ],
+    [
+     -46.69501,
+     -23.60035
+    ],
+    [
+     -46.69469,
+     -23.59975
+    ],
+    [
+     -46.69324,
+     -23.59774
+    ],
+    [
+     -46.6928,
+     -23.59675
+    ],
+    [
+     -46.69257,
+     -23.59549
+    ],
+    [
+     -46.69256,
+     -23.59382
+    ],
+    [
+     -46.69241,
+     -23.59289
+    ],
+    [
+     -46.69214,
+     -23.5921
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Vila Olímpia – Jardim Europa",
+   "landmark": "Paso por Vila Olímpia y la Ponte Cidade Jardim",
+   "coords": [
+    [
+     -46.69214,
+     -23.5921
+    ],
+    [
+     -46.69085,
+     -23.58831
+    ],
+    [
+     -46.69075,
+     -23.58695
+    ],
+    [
+     -46.69087,
+     -23.58544
+    ],
+    [
+     -46.6912,
+     -23.58452
+    ],
+    [
+     -46.69177,
+     -23.58344
+    ],
+    [
+     -46.69514,
+     -23.57757
+    ],
+    [
+     -46.69625,
+     -23.57576
+    ],
+    [
+     -46.69665,
+     -23.57525
+    ],
+    [
+     -46.6982,
+     -23.57378
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Jardim Europa – Vila Beatriz",
+   "landmark": "Zona de Faria Lima y Jardim Europa",
+   "coords": [
+    [
+     -46.6982,
+     -23.57378
+    ],
+    [
+     -46.7003,
+     -23.57229
+    ],
+    [
+     -46.70071,
+     -23.57178
+    ],
+    [
+     -46.70182,
+     -23.56927
+    ],
+    [
+     -46.7039,
+     -23.56365
+    ],
+    [
+     -46.70463,
+     -23.5623
+    ],
+    [
+     -46.7052,
+     -23.56152
+    ],
+    [
+     -46.70687,
+     -23.55998
+    ],
+    [
+     -46.70816,
+     -23.55917
+    ],
+    [
+     -46.71072,
+     -23.55802
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Vila Beatriz – Ponte do Jaguaré",
+   "landmark": "Tramo final hacia Boaçava y Jaguaré",
+   "coords": [
+    [
+     -46.71072,
+     -23.55802
+    ],
+    [
+     -46.71102,
+     -23.55789
+    ],
+    [
+     -46.71321,
+     -23.55673
+    ],
+    [
+     -46.72527,
+     -23.55084
+    ],
+    [
+     -46.7268,
+     -23.55004
+    ],
+    [
+     -46.72941,
+     -23.54849
+    ],
+    [
+     -46.73016,
+     -23.54813
+    ]
+   ]
+  }
+ ]
+}

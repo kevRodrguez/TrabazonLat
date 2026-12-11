@@ -1,0 +1,162 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways highway=primary name~'Avenida Italia', calzada en un sentido, grafo dirigido + Dijkstra); consultado 2026-12-11. Simplificado con Douglas-Peucker. Nombres de tramos según referencias populares aproximadas. ODbL.",
+ "corridor": "avenida-italia-montevideo",
+ "km": 4.9,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Tres Cruces – Hospital de Clínicas",
+   "landmark": "Inicio en Tres Cruces, sentido este",
+   "coords": [
+    [
+     -56.15897,
+     -34.89222
+    ],
+    [
+     -56.1548,
+     -34.89121
+    ],
+    [
+     -56.15271,
+     -34.89071
+    ],
+    [
+     -56.15062,
+     -34.89021
+    ],
+    [
+     -56.14924,
+     -34.88968
+    ],
+    [
+     -56.14875,
+     -34.88946
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Hospital de Clínicas – Unión",
+   "landmark": "Paso por Parque Batlle",
+   "coords": [
+    [
+     -56.14875,
+     -34.88946
+    ],
+    [
+     -56.147,
+     -34.88867
+    ],
+    [
+     -56.14494,
+     -34.88789
+    ],
+    [
+     -56.14326,
+     -34.88737
+    ],
+    [
+     -56.14159,
+     -34.88685
+    ],
+    [
+     -56.13865,
+     -34.88675
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Unión Centro",
+   "landmark": "Zona de La Unión",
+   "coords": [
+    [
+     -56.13865,
+     -34.88675
+    ],
+    [
+     -56.13728,
+     -34.8867
+    ],
+    [
+     -56.13493,
+     -34.88677
+    ],
+    [
+     -56.13258,
+     -34.88683
+    ],
+    [
+     -56.13022,
+     -34.88689
+    ],
+    [
+     -56.12787,
+     -34.88695
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Unión – Malvín Nuevo",
+   "landmark": "Hacia Malvín Nuevo",
+   "coords": [
+    [
+     -56.12787,
+     -34.88695
+    ],
+    [
+     -56.1262,
+     -34.88699
+    ],
+    [
+     -56.12392,
+     -34.88709
+    ],
+    [
+     -56.12165,
+     -34.88718
+    ],
+    [
+     -56.11937,
+     -34.88728
+    ],
+    [
+     -56.11709,
+     -34.88737
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Malvín Nuevo – Malvín",
+   "landmark": "Tramo final hacia Malvín",
+   "coords": [
+    [
+     -56.11709,
+     -34.88737
+    ],
+    [
+     -56.11487,
+     -34.88742
+    ],
+    [
+     -56.11265,
+     -34.88747
+    ],
+    [
+     -56.11083,
+     -34.88725
+    ],
+    [
+     -56.10866,
+     -34.88677
+    ],
+    [
+     -56.10648,
+     -34.88629
+    ]
+   ]
+  }
+ ]
+}

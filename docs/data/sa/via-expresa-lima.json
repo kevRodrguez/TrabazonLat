@@ -1,0 +1,174 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways highway=motorway name~'Vía Expresa Luis Fernán Bedoya Reyes', calzada en un sentido, grafo dirigido + Dijkstra); consultado 2026-12-11. Simplificado con Douglas-Peucker. Nombres de tramos según referencias populares aproximadas. ODbL.",
+ "corridor": "via-expresa-lima",
+ "km": 7.5,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Av. Grau – Lince",
+   "landmark": "Inicio cerca de la Av. Grau, sentido sur",
+   "coords": [
+    [
+     -77.03248,
+     -12.0679
+    ],
+    [
+     -77.03165,
+     -12.07026
+    ],
+    [
+     -77.03074,
+     -12.07259
+    ],
+    [
+     -77.02984,
+     -12.07492
+    ],
+    [
+     -77.02801,
+     -12.07918
+    ],
+    [
+     -77.02752,
+     -12.08039
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Lince – Javier Prado",
+   "landmark": "Paso por Lince hasta San Isidro",
+   "coords": [
+    [
+     -77.02752,
+     -12.08039
+    ],
+    [
+     -77.02456,
+     -12.08777
+    ],
+    [
+     -77.02402,
+     -12.08884
+    ],
+    [
+     -77.02319,
+     -12.09002
+    ],
+    [
+     -77.02294,
+     -12.09093
+    ],
+    [
+     -77.02294,
+     -12.09164
+    ],
+    [
+     -77.02308,
+     -12.09216
+    ],
+    [
+     -77.02336,
+     -12.09276
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Javier Prado – San Isidro Sur",
+   "landmark": "Cruce con la Av. Javier Prado",
+   "coords": [
+    [
+     -77.02336,
+     -12.09276
+    ],
+    [
+     -77.02662,
+     -12.09986
+    ],
+    [
+     -77.02713,
+     -12.10122
+    ],
+    [
+     -77.02749,
+     -12.1029
+    ],
+    [
+     -77.02752,
+     -12.10512
+    ],
+    [
+     -77.02748,
+     -12.10535
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Miraflores – Angamos",
+   "landmark": "Entrada a Miraflores hasta Angamos",
+   "coords": [
+    [
+     -77.02748,
+     -12.10535
+    ],
+    [
+     -77.02732,
+     -12.10632
+    ],
+    [
+     -77.02659,
+     -12.10828
+    ],
+    [
+     -77.02614,
+     -12.11206
+    ],
+    [
+     -77.0261,
+     -12.11347
+    ],
+    [
+     -77.02632,
+     -12.11716
+    ],
+    [
+     -77.02611,
+     -12.11857
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Angamos – Surquillo",
+   "landmark": "Tramo final hacia Surquillo",
+   "coords": [
+    [
+     -77.02611,
+     -12.11857
+    ],
+    [
+     -77.02589,
+     -12.11962
+    ],
+    [
+     -77.02528,
+     -12.12133
+    ],
+    [
+     -77.02421,
+     -12.12556
+    ],
+    [
+     -77.02325,
+     -12.1285
+    ],
+    [
+     -77.0223,
+     -12.13144
+    ]
+   ]
+  }
+ ]
+}

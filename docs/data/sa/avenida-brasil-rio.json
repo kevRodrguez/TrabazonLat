@@ -1,0 +1,202 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways highway=motorway name~'Avenida Brasil', calzada en un sentido, grafo dirigido + Dijkstra); consultado 2026-12-11. Simplificado con Douglas-Peucker. Nombres de tramos según referencias populares aproximadas. ODbL.",
+ "corridor": "avenida-brasil-rio",
+ "km": 10.9,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Manguinhos – Maré Sur",
+   "landmark": "Inicio a la altura de la Fiocruz",
+   "coords": [
+    [
+     -43.24393,
+     -22.87388
+    ],
+    [
+     -43.24608,
+     -22.87112
+    ],
+    [
+     -43.24665,
+     -22.8701
+    ],
+    [
+     -43.24704,
+     -22.86909
+    ],
+    [
+     -43.24721,
+     -22.86836
+    ],
+    [
+     -43.24763,
+     -22.86568
+    ],
+    [
+     -43.24779,
+     -22.86413
+    ],
+    [
+     -43.24753,
+     -22.85522
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Maré Sur – Maré Norte",
+   "landmark": "Frente al Complexo da Maré",
+   "coords": [
+    [
+     -43.24753,
+     -22.85522
+    ],
+    [
+     -43.24744,
+     -22.85224
+    ],
+    [
+     -43.24701,
+     -22.84924
+    ],
+    [
+     -43.24701,
+     -22.8487
+    ],
+    [
+     -43.24719,
+     -22.84777
+    ],
+    [
+     -43.24779,
+     -22.84643
+    ],
+    [
+     -43.24861,
+     -22.84538
+    ],
+    [
+     -43.25378,
+     -22.83975
+    ],
+    [
+     -43.25464,
+     -22.83889
+    ],
+    [
+     -43.25528,
+     -22.83842
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Maré Norte – Penha",
+   "landmark": "Hacia Ramos y Penha",
+   "coords": [
+    [
+     -43.25528,
+     -22.83842
+    ],
+    [
+     -43.25572,
+     -22.83809
+    ],
+    [
+     -43.25726,
+     -22.83722
+    ],
+    [
+     -43.26841,
+     -22.83127
+    ],
+    [
+     -43.26992,
+     -22.83039
+    ],
+    [
+     -43.2731,
+     -22.82791
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Penha – Cordovil",
+   "landmark": "Paso por Penha y Cordovil",
+   "coords": [
+    [
+     -43.2731,
+     -22.82791
+    ],
+    [
+     -43.28033,
+     -22.82227
+    ],
+    [
+     -43.28394,
+     -22.81945
+    ],
+    [
+     -43.28756,
+     -22.81663
+    ],
+    [
+     -43.28833,
+     -22.8161
+    ],
+    [
+     -43.28946,
+     -22.81553
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Cordovil – Vigário Geral",
+   "landmark": "Tramo final hacia Vigário Geral",
+   "coords": [
+    [
+     -43.28946,
+     -22.81553
+    ],
+    [
+     -43.28968,
+     -22.81543
+    ],
+    [
+     -43.29063,
+     -22.81514
+    ],
+    [
+     -43.29428,
+     -22.8143
+    ],
+    [
+     -43.29534,
+     -22.81423
+    ],
+    [
+     -43.2961,
+     -22.81433
+    ],
+    [
+     -43.30414,
+     -22.8162
+    ],
+    [
+     -43.30545,
+     -22.81658
+    ],
+    [
+     -43.30674,
+     -22.81716
+    ],
+    [
+     -43.30946,
+     -22.81882
+    ]
+   ]
+  }
+ ]
+}

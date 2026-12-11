@@ -1,0 +1,162 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways highway=motorway name~'Marginal Tietê', calzada en un sentido, grafo dirigido + Dijkstra); consultado 2026-12-11. Simplificado con Douglas-Peucker. Nombres de tramos según referencias populares aproximadas. ODbL.",
+ "corridor": "marginal-tiete-sp",
+ "km": 6.7,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Lapa – Barra Funda",
+   "landmark": "Inicio en la Lapa, sentido centro",
+   "coords": [
+    [
+     -46.69634,
+     -23.50851
+    ],
+    [
+     -46.69516,
+     -23.50855
+    ],
+    [
+     -46.69397,
+     -23.50871
+    ],
+    [
+     -46.68904,
+     -23.5097
+    ],
+    [
+     -46.6841,
+     -23.51069
+    ],
+    [
+     -46.68358,
+     -23.51088
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Barra Funda – Ponte do Limão",
+   "landmark": "Barra Funda hacia la Ponte do Limão",
+   "coords": [
+    [
+     -46.68358,
+     -23.51088
+    ],
+    [
+     -46.68228,
+     -23.5116
+    ],
+    [
+     -46.67958,
+     -23.51359
+    ],
+    [
+     -46.67826,
+     -23.51417
+    ],
+    [
+     -46.67716,
+     -23.51445
+    ],
+    [
+     -46.67175,
+     -23.51512
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Ponte do Limão – Ponte da Casa Verde",
+   "landmark": "Paso por Casa Verde",
+   "coords": [
+    [
+     -46.67175,
+     -23.51512
+    ],
+    [
+     -46.67013,
+     -23.51532
+    ],
+    [
+     -46.66851,
+     -23.51552
+    ],
+    [
+     -46.66528,
+     -23.51593
+    ],
+    [
+     -46.66205,
+     -23.51633
+    ],
+    [
+     -46.65882,
+     -23.51673
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Ponte da Casa Verde – Ponte das Bandeiras",
+   "landmark": "Acercamiento al centro por la Luz",
+   "coords": [
+    [
+     -46.65882,
+     -23.51673
+    ],
+    [
+     -46.65583,
+     -23.51711
+    ],
+    [
+     -46.65285,
+     -23.51748
+    ],
+    [
+     -46.65111,
+     -23.51771
+    ],
+    [
+     -46.64937,
+     -23.51794
+    ],
+    [
+     -46.6459,
+     -23.51839
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Ponte das Bandeiras – Cruzeiro do Sul",
+   "landmark": "Final cerca de la Ponte Cruzeiro do Sul",
+   "coords": [
+    [
+     -46.6459,
+     -23.51839
+    ],
+    [
+     -46.64275,
+     -23.51892
+    ],
+    [
+     -46.64078,
+     -23.51892
+    ],
+    [
+     -46.63882,
+     -23.51893
+    ],
+    [
+     -46.63643,
+     -23.51901
+    ],
+    [
+     -46.63291,
+     -23.51925
+    ]
+   ]
+  }
+ ]
+}

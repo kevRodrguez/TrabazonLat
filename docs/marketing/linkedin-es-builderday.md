@@ -1,6 +1,6 @@
 # LinkedIn · Español · Supabase Builder Day
 
-> Borrador. Etiqueta a la página de Supabase escribiendo "@Supabase" en LinkedIn y eligiendo la página oficial del menú (no pegues el texto tal cual). No menciono organizadores ni jurados por nombre: si quieres agradecer a alguien, añádelo tú.
+> Borrador. Las menciones `@[clave]` se etiquetan a mano desde el menú de LinkedIn: ver la tabla "Menciones" al final.
 
 ## Gancho — opción A
 90 minutos. Una carretera que me hizo llegar tarde.
@@ -19,7 +19,7 @@ Camino al evento, de Santa Ana a San Salvador, nos agarró Los Chorros, todavía
 Así que eso construí: Trabazón 🚗
 El estado en tiempo real de una carretera, partida en tramos, reportado por la gente que la maneja.
 
-Lo que salió en esos 90 minutos, sobre @Supabase:
+Lo que salió en esos 90 minutos, sobre @[supabase]:
 
 🗺️ Postgres + PostGIS: cada carretera es una línea partida en tramos, con su estado: fluido, lento, detenido, cerrado o sin datos.
 🔐 Auth anónima + RLS: cualquiera reporta en dos toques sin registrarse, y las políticas cuidan qué puede escribir cada quien.
@@ -33,6 +33,8 @@ Y como el evento pasó en 14 ciudades a la vez, la app recopiló los tramos más
 
 Después del evento le seguí: ya hay más carreteras de El Salvador, Centroamérica y Sudamérica, y se puede usar con o sin registro.
 
+Gracias a @[ailabs-sv], @[fuentescreativas], @[irenehl], @[wmoralesdev] y @[carolmonroe] por el Builder Day en San Salvador 🙌 Y a @[supabase] por la plataforma que hizo posible construirla en 90 minutos.
+
 El código es público: github.com/kevRodrguez/TrabazonLat
 
 👉 Pruébala: https://trabazon.lat
@@ -43,6 +45,21 @@ El código es público: github.com/kevRodrguez/TrabazonLat
 #SupabaseBuilderDay #Supabase #BuildInPublic #ElSalvador #Postgres
 
 ---
+
+## Menciones en LinkedIn (cómo etiquetarlas)
+
+En LinkedIn una mención solo funciona si la eliges del menú: escribe `@` y las primeras letras del nombre, y elige el perfil cuya URL coincide con la de esta tabla. En el texto, cada mención aparece como `@[clave]`: sustitúyela por la etiqueta real (LinkedIn mostrará el nombre del perfil).
+
+| En el texto | Perfil |
+|---|---|
+| `@[supabase]` (principal) | https://www.linkedin.com/company/supabase/ |
+| `@[ailabs-sv]` | https://www.linkedin.com/company/ailabs-sv |
+| `@[fuentescreativas]` | https://www.linkedin.com/in/fuentescreativas/ |
+| `@[irenehl]` | https://www.linkedin.com/in/irenehl/ |
+| `@[wmoralesdev]` | https://www.linkedin.com/in/wmoralesdev/ |
+| `@[carolmonroe]` | https://www.linkedin.com/in/carolmonroe/ |
+
+LinkedIn no notifica bien a más de unas 5–6 personas por post; si te sobra alguien, mejor etiquétalo en el primer comentario.
 
 ## Imágenes (en este orden)
 1. `screenshots/collage-linkedin.png` (1080×1350): portada.

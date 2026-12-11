@@ -14,7 +14,7 @@ Ahí decidí que la próxima vez quería saberlo antes.
 
 ## Cuerpo (va después del gancho elegido)
 
-Íbamos camino al Supabase Builder Day. Los Chorros, todavía en obras.
+Íbamos camino al @[supabase] Builder Day. Los Chorros, todavía en obras.
 Tardamos demasiado.
 
 No por falta de app: Waze nos mostró el tráfico, pero cuando ya era muy tarde para agarrar una ruta alterna.
@@ -41,11 +41,28 @@ Funciona mejor entre más seamos. Si pasas por Los Chorros (o por cualquier tram
 👉 https://trabazon.lat
 ¿Falta tu carretera? Vota por ella: https://trabazon.lat/votar
 
+Gracias a @[ailabs-sv], @[fuentescreativas], @[irenehl], @[wmoralesdev] y @[carolmonroe] por el Builder Day en San Salvador, donde empezó todo.
+
 ⚠️ Un favor: nunca reportes manejando. Que lo haga quien va de copiloto, o hazlo cuando estés detenido en un lugar seguro.
 
 #ElSalvador #LosChorros #Trabazon #Comunidad #Movilidad
 
 ---
+
+## Menciones en LinkedIn (cómo etiquetarlas)
+
+En LinkedIn una mención solo funciona si la eliges del menú: escribe `@` y las primeras letras del nombre, y elige el perfil cuya URL coincide con la de esta tabla. En el texto, cada mención aparece como `@[clave]`: sustitúyela por la etiqueta real (LinkedIn mostrará el nombre del perfil).
+
+| En el texto | Perfil |
+|---|---|
+| `@[supabase]` (principal) | https://www.linkedin.com/company/supabase/ |
+| `@[ailabs-sv]` | https://www.linkedin.com/company/ailabs-sv |
+| `@[fuentescreativas]` | https://www.linkedin.com/in/fuentescreativas/ |
+| `@[irenehl]` | https://www.linkedin.com/in/irenehl/ |
+| `@[wmoralesdev]` | https://www.linkedin.com/in/wmoralesdev/ |
+| `@[carolmonroe]` | https://www.linkedin.com/in/carolmonroe/ |
+
+LinkedIn no notifica bien a más de unas 5–6 personas por post; si te sobra alguien, mejor etiquétalo en el primer comentario.
 
 ## Imágenes (carrusel o 3 fotos, en este orden)
 1. `screenshots/collage-linkedin.png` (1080×1350): landing + tablero + ranking. Si subes solo una imagen, que sea esta.

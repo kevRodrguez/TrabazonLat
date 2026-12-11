@@ -1,0 +1,30 @@
+{
+  "title": "My route",
+  "save": "Save {segment} to My route",
+  "unsave": "Remove {segment} from My route",
+  "saveCorridor": "Save all of {corridor} to My route",
+  "unsaveCorridor": "Remove {corridor} from My route",
+  "saved": "Saved to My route ⭐",
+  "removed": "Removed from My route",
+  "summaryAllClear": "Your route: all clear 🎉",
+  "summaryNoData": "Your route: no reports yet",
+  "summaryBad": "Your route: {status} at {segment}",
+  "summaryMore": "{text} (+{n} more)",
+  "state": {
+    "lento": "slow",
+    "detenido": "stopped",
+    "cerrado": "closed"
+  },
+  "seeAll": "See my route",
+  "edit": "Edit",
+  "done": "Done",
+  "remove": "Remove {segment}",
+  "localNote": "Saved on this phone only.",
+  "login": "Sign in to have it everywhere",
+  "emptyTitle": "No route yet",
+  "emptyText": "Open a road and tap the ⭐ on the segments you drive every day.",
+  "emptyCta": "Pick a road",
+  "back": "Back",
+  "metaTitle": "My route",
+  "loading": "Loading your route…"
+}

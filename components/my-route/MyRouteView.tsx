@@ -28,11 +28,7 @@ export function MyRouteView() {
 
   // Carga de nombres + estado actual de los favoritos.
   useEffect(() => {
-    if (!route.ready) return;
-    if (!idsKey) {
-      setItems([]);
-      return;
-    }
+    if (!route.ready || !idsKey) return;
     let active = true;
     createClient()
       .from("segments")
@@ -127,7 +123,7 @@ export function MyRouteView() {
         <LanguageToggle />
       </header>
 
-      {!route.ready || (items === null && idsKey) ? (
+      {!route.ready || (items === null && idsKey !== "") ? (
         <div className="flex flex-col items-center gap-3 py-16" role="status">
           <Mascot status="sin_datos" size={64} className="animate-bob" />
           <p className="text-ink-soft">{t("myroute.loading")}</p>

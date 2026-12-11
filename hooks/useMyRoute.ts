@@ -1,5 +1,5 @@
 "use client";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useSyncExternalStore } from "react";
 import { createClient } from "@/lib/supabase/client";
 
 /**
@@ -14,12 +14,13 @@ const KEY = "trabazon.myRoute";
 
 type State = { ids: string[]; ready: boolean; remoteUserId: string | null };
 let state: State = { ids: [], ready: false, remoteUserId: null };
-const listeners = new Set<(s: State) => void>();
+const SERVER_STATE: State = { ids: [], ready: false, remoteUserId: null };
+const listeners = new Set<() => void>();
 let started = false;
 
 function set(next: Partial<State>) {
   state = { ...state, ...next };
-  listeners.forEach((l) => l(state));
+  listeners.forEach((l) => l());
 }
 
 function readLocal(): string[] {
@@ -113,17 +114,16 @@ async function persist(next: string[], added: string[], removed: string[]) {
   if (results.some((r) => r.error)) set({ ids: prev }); // revertir
 }
 
-export function useMyRoute() {
-  const [s, setS] = useState<State>(state);
+function subscribe(cb: () => void) {
+  listeners.add(cb);
+  start();
+  return () => {
+    listeners.delete(cb);
+  };
+}
 
-  useEffect(() => {
-    listeners.add(setS);
-    setS(state);
-    start();
-    return () => {
-      listeners.delete(setS);
-    };
-  }, []);
+export function useMyRoute() {
+  const s = useSyncExternalStore(subscribe, () => state, () => SERVER_STATE);
 
   const has = useCallback((id: string) => s.ids.includes(id), [s.ids]);
 

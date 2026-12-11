@@ -90,7 +90,7 @@ export function MyRouteCard({ items, now, showCorridor, onSelect, onRemove, foot
               </span>
             </>
           );
-          const rowCls = `flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left ${pulsing?.has(s.id) ? "animate-pulse bg-lime/40" : ""}`;
+          const rowCls = `flex min-h-14 min-w-0 flex-1 items-center gap-3 px-3 py-2 text-left ${pulsing?.has(s.id) ? "animate-pulse bg-lime/40" : ""}`;
           return (
             <li key={s.id} className="flex items-center">
               {onRemove ? (

@@ -94,3 +94,12 @@ Reducir consumo: refresco por demanda (solo corredores abiertos en los últimos 
 **Decisión del usuario:** solo plan gratuito, sin gasto; ciudades sin fuente → solo reportes de la comunidad.
 
 **Opción coherente con "gratis" y con los términos:** datos abiertos oficiales con licencia que permite reutilizar, solo para las ciudades que los publican (LTA Singapur con Singapore Open Data Licence, TfL Londres, 511NY, 511 SF Bay, 511 Ontario). Ninguna cubre San Salvador, CDMX, Santiago, Rosario ni Manta. Los términos de almacenamiento de cada una están sin verificar (ver tabla).
+
+## Conclusión final (cerrada por el usuario)
+
+No hay una fuente automática gratuita y legal para guardar el estado de tráfico en nuestra base, y menos para San Salvador/Los Chorros. **Los tramos seguirán alimentándose solo con reportes de la comunidad. No se implementa la fase 2 (`ingest-traffic`, `segment_traffic`).**
+
+Ideas abiertas, sin investigar a fondo (decisión futura de producto):
+- Datos abiertos oficiales en Singapur, Londres, Nueva York, San Francisco y Toronto (falta confirmar licencias de almacenamiento).
+- Mosaicos de tráfico de TomTom pintados en el cliente sin guardar (falta confirmar que los términos permitan mostrarlos sobre nuestro mapa; no cubre San Salvador).
+- Velocidad pasiva compartida por los propios usuarios al conducir (fuente propia, sin términos de terceros; requiere permisos de ubicación, privacidad y masa crítica).

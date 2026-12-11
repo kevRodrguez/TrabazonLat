@@ -5,12 +5,14 @@ import esMap from "@/messages/es/map.json";
 import esRanking from "@/messages/es/ranking.json";
 import esAlerts from "@/messages/es/alerts.json";
 import esLanding from "@/messages/es/landing.json";
+import esVotes from "@/messages/es/votes.json";
 import enCommon from "@/messages/en/common.json";
 import enDashboard from "@/messages/en/dashboard.json";
 import enMap from "@/messages/en/map.json";
 import enRanking from "@/messages/en/ranking.json";
 import enAlerts from "@/messages/en/alerts.json";
 import enLanding from "@/messages/en/landing.json";
+import enVotes from "@/messages/en/votes.json";
 
 export const LOCALES = ["es", "en"] as const;
 export type Locale = (typeof LOCALES)[number];
@@ -20,8 +22,8 @@ export const LOCALE_COOKIE = "lang";
 export type Messages = Record<string, unknown>;
 
 const dictionaries: Record<Locale, Messages> = {
-  es: { common: esCommon, dashboard: esDashboard, map: esMap, ranking: esRanking, alerts: esAlerts, landing: esLanding },
-  en: { common: enCommon, dashboard: enDashboard, map: enMap, ranking: enRanking, alerts: enAlerts, landing: enLanding },
+  es: { common: esCommon, dashboard: esDashboard, map: esMap, ranking: esRanking, alerts: esAlerts, landing: esLanding, votes: esVotes },
+  en: { common: enCommon, dashboard: enDashboard, map: enMap, ranking: enRanking, alerts: enAlerts, landing: enLanding, votes: enVotes },
 };
 
 export function getMessages(locale: Locale): Messages {

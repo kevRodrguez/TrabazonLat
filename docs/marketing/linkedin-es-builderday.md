@@ -10,6 +10,30 @@ Y una app en producción al final del Supabase Builder Day.
 En el Supabase Builder Day San Salvador tuve 90 minutos para construir algo.
 Construí la app que me habría ahorrado el tráfico de la mañana.
 
+## Ganchos más naturales (opciones C–G)
+
+**C**
+No llegué al Builder Day con la idea.
+Me la encontré en el camino, atorado en Los Chorros.
+
+**D**
+Si vienes de Santa Ana a San Salvador, ya sabes lo que es Los Chorros en obras.
+Eso fue lo que me tocó camino al Supabase Builder Day, y de ahí salió lo que construí.
+
+**E**
+No pensaba hacer una app de tráfico en el Builder Day.
+Los Chorros decidió por mí.
+
+**F**
+Waze nos avisó del tráfico cuando ya no había por dónde salir.
+Ese mismo día, en el Supabase Builder Day, me puse a construir lo que me hubiera gustado tener.
+
+**G**
+Tenía 90 minutos para construir algo en el Supabase Builder Day.
+La idea ya la traía del camino: el rato que pasamos atorados en Los Chorros.
+
+> Si usas C, D, E o G, el primer párrafo del cuerpo repite el viaje: recórtalo a "Waze nos mostró el tráfico cuando ya era muy tarde para desviarnos." Con F, quita esa frase del cuerpo.
+
 ---
 
 ## Cuerpo

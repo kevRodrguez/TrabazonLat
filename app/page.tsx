@@ -24,7 +24,7 @@ export default async function Home() {
   return (
     <div className="overflow-x-hidden">
       <Header />
-      <Hero segments={segments} hasChorros={!!chorros} />
+      <Hero segments={segments} hasChorros={!!chorros} activeCities={new Set(cities.map((c) => c.city)).size} />
       {chorros && <About segments={segments} />}
       <How />
       {chorros && <Previews segments={segments} />}

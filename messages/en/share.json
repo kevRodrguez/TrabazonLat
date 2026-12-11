@@ -1,0 +1,17 @@
+{
+  "live": "LIVE",
+  "updated": "updated {when}",
+  "emptyTitle": "Be the first to report",
+  "emptySub": "Nobody has reported yet. Your report helps everyone.",
+  "worst": "Worst right now",
+  "domain": "trabazon.lat",
+  "landingTitle": "Your road, called out by the people driving it",
+  "landingSub": "Live status by stretch, reported by the community",
+  "citiesTitle": "Pick your city",
+  "citiesSub": "Roads in 14 cities, with live status",
+  "votesTitle": "Vote for the next route",
+  "votesSub": "Tell us which road you want on Jammed",
+  "cityDescription": "{corridor}: {status} right now. Live status by stretch, reported by the community.",
+  "hoursAgo": "{n} h ago",
+  "daysAgo": "{n} d ago"
+}

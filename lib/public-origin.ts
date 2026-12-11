@@ -1,4 +1,5 @@
 import type { NextRequest } from "next/server";
+import { SITE_URLS } from "@/lib/site-url";
 
 /**
  * Origen público de la app. Detrás de un proxy (Dokploy/Traefik) `request.nextUrl.origin`
@@ -11,5 +12,5 @@ export function publicOrigin(request: NextRequest): string {
   if (host && !/^(0\.0\.0\.0|127\.0\.0\.1|\[::\])(:\d+)?$/.test(host)) {
     return `${proto ?? (host.startsWith("localhost") ? "http" : "https")}://${host.split(",")[0].trim()}`;
   }
-  return process.env.NEXT_PUBLIC_SITE_URL ?? request.nextUrl.origin;
+  return SITE_URLS[0] ?? request.nextUrl.origin;
 }

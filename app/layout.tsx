@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
 import { I18nProvider } from "@/lib/i18n/client";
 import { getT } from "@/lib/i18n/server";
+import { ServiceWorkerRegister } from "@/components/pwa/ServiceWorkerRegister";
 import "./globals.css";
 
 const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin"], weight: ["800"] });
@@ -13,6 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://trabazon.lat"),
     title: { default: `${t("common.appName")} · ${t("common.tagline")}`, template: `%s · ${t("common.appName")}` },
     description: t("common.tagline"),
+    appleWebApp: { capable: true, title: t("common.appName"), statusBarStyle: "default" },
   };
 }
 
@@ -30,6 +32,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full bg-cream text-ink">
         <I18nProvider locale={locale} messages={messages}>
           {children}
+          <ServiceWorkerRegister />
         </I18nProvider>
       </body>
     </html>

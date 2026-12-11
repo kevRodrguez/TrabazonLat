@@ -1,0 +1,191 @@
+{
+ "slug": "troncal-del-norte",
+ "name": "Troncal del Norte (CA-4)",
+ "km": 10.5,
+ "source": "OpenStreetMap via Overpass API (ways CA-4 \"Carretera Troncal del Norte\"; polilinea continua en un sentido, sentido norte, Ciudad Delgado -> Apopa); consultado 2026-12-11. Simplificado con Douglas-Peucker; nombres de tramos tomados de puntos de referencia de OSM cercanos; ODbL.",
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Atlacatl - Ciudad Delgado",
+   "landmark": "Salida de la Colonia Atlacatl por Ciudad Delgado",
+   "coords": [
+    [
+     -89.17587,
+     13.71461
+    ],
+    [
+     -89.1748,
+     13.71865
+    ],
+    [
+     -89.17254,
+     13.72158
+    ],
+    [
+     -89.17245,
+     13.72251
+    ],
+    [
+     -89.17291,
+     13.72401
+    ],
+    [
+     -89.17276,
+     13.7247
+    ],
+    [
+     -89.17012,
+     13.72669
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Ciudad Delgado - Arenales",
+   "landmark": "Hasta el puente de la Calle a Cantón El Arenal",
+   "coords": [
+    [
+     -89.17012,
+     13.72669
+    ],
+    [
+     -89.16978,
+     13.72751
+    ],
+    [
+     -89.17039,
+     13.72942
+    ],
+    [
+     -89.17036,
+     13.73021
+    ],
+    [
+     -89.16711,
+     13.73554
+    ],
+    [
+     -89.16728,
+     13.73699
+    ],
+    [
+     -89.16681,
+     13.73912
+    ],
+    [
+     -89.16763,
+     13.74108
+    ],
+    [
+     -89.16964,
+     13.74259
+    ],
+    [
+     -89.16989,
+     13.7449
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Arenales - Nueva Cayalá",
+   "landmark": "Tramo abierto hasta la Colonia Nueva Cayalá y Colonia San Jorge",
+   "coords": [
+    [
+     -89.16989,
+     13.7449
+    ],
+    [
+     -89.16974,
+     13.74725
+    ],
+    [
+     -89.16614,
+     13.75552
+    ],
+    [
+     -89.16649,
+     13.75854
+    ],
+    [
+     -89.165,
+     13.76453
+    ],
+    [
+     -89.16638,
+     13.76845
+    ],
+    [
+     -89.16605,
+     13.77242
+    ],
+    [
+     -89.16679,
+     13.77385
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Nueva Cayalá - Paso a Desnivel Las Américas",
+   "landmark": "Colonia Los Olivos y Reparto Santa Marta, hasta el Paso a Desnivel Las Américas",
+   "coords": [
+    [
+     -89.16679,
+     13.77385
+    ],
+    [
+     -89.16867,
+     13.77615
+    ],
+    [
+     -89.16989,
+     13.77885
+    ],
+    [
+     -89.17112,
+     13.78156
+    ],
+    [
+     -89.17237,
+     13.78425
+    ],
+    [
+     -89.17359,
+     13.78696
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Las Américas - Apopa",
+   "landmark": "Jardines del Norte, Selectos Apopa y entrada a Apopa",
+   "coords": [
+    [
+     -89.17359,
+     13.78696
+    ],
+    [
+     -89.17475,
+     13.78951
+    ],
+    [
+     -89.1759,
+     13.79207
+    ],
+    [
+     -89.17708,
+     13.79462
+    ],
+    [
+     -89.17739,
+     13.79732
+    ],
+    [
+     -89.177,
+     13.80009
+    ]
+   ]
+  }
+ ]
+}

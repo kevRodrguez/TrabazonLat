@@ -1,0 +1,183 @@
+{
+ "slug": "autopista-comalapa",
+ "name": "Autopista Comalapa (RN-5)",
+ "km": 10.4,
+ "source": "OpenStreetMap via Overpass API (ways RN 5 \"Autopista Comalapa\"; polilinea continua en un sentido, sentido aeropuerto, primeros 10 km desde el inicio al norte); consultado 2026-12-11. Simplificado con Douglas-Peucker; nombres de tramos tomados de puntos de referencia de OSM cercanos; ODbL.",
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Inicio de autopista - Principado de Asturias",
+   "landmark": "Entrada a la autopista hasta la Plaza Comercial Principado de Asturias (nombre aproximado)",
+   "coords": [
+    [
+     -89.16325,
+     13.65328
+    ],
+    [
+     -89.15946,
+     13.65427
+    ],
+    [
+     -89.15476,
+     13.65648
+    ],
+    [
+     -89.15341,
+     13.65664
+    ],
+    [
+     -89.15215,
+     13.65641
+    ],
+    [
+     -89.15084,
+     13.65565
+    ],
+    [
+     -89.1435,
+     13.64833
+    ],
+    [
+     -89.14083,
+     13.64639
+    ],
+    [
+     -89.13716,
+     13.64442
+    ],
+    [
+     -89.1336,
+     13.64409
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Principado de Asturias - Santo Tomás",
+   "landmark": "Acceso a Santo Tomás, gasolinera ALBA y Selectos Santo Tomás",
+   "coords": [
+    [
+     -89.1336,
+     13.64409
+    ],
+    [
+     -89.1313,
+     13.64406
+    ],
+    [
+     -89.12916,
+     13.64331
+    ],
+    [
+     -89.12765,
+     13.64165
+    ],
+    [
+     -89.12645,
+     13.63975
+    ],
+    [
+     -89.12523,
+     13.63786
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Santo Tomás - Calle a San Marcos",
+   "landmark": "Hasta el puente de la Calle a San Marcos",
+   "coords": [
+    [
+     -89.12523,
+     13.63786
+    ],
+    [
+     -89.12431,
+     13.63535
+    ],
+    [
+     -89.12404,
+     13.63272
+    ],
+    [
+     -89.1239,
+     13.63006
+    ],
+    [
+     -89.12341,
+     13.62744
+    ],
+    [
+     -89.1237,
+     13.6248
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Calle a San Marcos - tramo abierto I",
+   "landmark": "Autopista abierta después del cruce con San Marcos (nombre aproximado)",
+   "coords": [
+    [
+     -89.1237,
+     13.6248
+    ],
+    [
+     -89.12365,
+     13.62368
+    ],
+    [
+     -89.12184,
+     13.61806
+    ],
+    [
+     -89.1226,
+     13.61391
+    ],
+    [
+     -89.12251,
+     13.6128
+    ],
+    [
+     -89.12188,
+     13.61155
+    ],
+    [
+     -89.11929,
+     13.60948
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Tramo abierto II",
+   "landmark": "Autopista abierta rumbo al aeropuerto (nombre aproximado)",
+   "coords": [
+    [
+     -89.11929,
+     13.60948
+    ],
+    [
+     -89.11825,
+     13.60614
+    ],
+    [
+     -89.11927,
+     13.6026
+    ],
+    [
+     -89.1202,
+     13.59904
+    ],
+    [
+     -89.12119,
+     13.5955
+    ],
+    [
+     -89.1234,
+     13.59254
+    ]
+   ]
+  }
+ ]
+}

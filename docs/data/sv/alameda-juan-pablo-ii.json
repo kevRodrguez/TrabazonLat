@@ -1,0 +1,171 @@
+{
+ "slug": "alameda-juan-pablo-ii",
+ "name": "Alameda Juan Pablo II",
+ "km": 7.6,
+ "source": "OpenStreetMap via Overpass API (ways Prolongación Juan Pablo II / Alameda Juan Pablo II; polilinea continua en un sentido, sentido oriente, Rotonda Luceiro -> Barrio Concepción); consultado 2026-12-11. Simplificado con Douglas-Peucker; nombres de tramos tomados de puntos de referencia de OSM cercanos; ODbL.",
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Rotonda Luceiro - Escalón Norte",
+   "landmark": "Desde la Rotonda Luceiro por Altos de la Escalón",
+   "coords": [
+    [
+     -89.24715,
+     13.71444
+    ],
+    [
+     -89.24589,
+     13.71415
+    ],
+    [
+     -89.24413,
+     13.71449
+    ],
+    [
+     -89.2392,
+     13.71422
+    ],
+    [
+     -89.2365,
+     13.71168
+    ],
+    [
+     -89.23486,
+     13.71098
+    ],
+    [
+     -89.23217,
+     13.71062
+    ],
+    [
+     -89.23113,
+     13.71001
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Escalón Norte - Boulevard de los Héroes",
+   "landmark": "Paradas de buses y Residencial Juan Pablo II, hasta el Boulevard de los Héroes",
+   "coords": [
+    [
+     -89.23113,
+     13.71001
+    ],
+    [
+     -89.22831,
+     13.70831
+    ],
+    [
+     -89.22552,
+     13.70659
+    ],
+    [
+     -89.22266,
+     13.70501
+    ],
+    [
+     -89.21961,
+     13.70432
+    ],
+    [
+     -89.21631,
+     13.7041
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Boulevard de los Héroes - Metrocentro",
+   "landmark": "Frente a Metrosur y Metrocentro",
+   "coords": [
+    [
+     -89.21631,
+     13.7041
+    ],
+    [
+     -89.21467,
+     13.70378
+    ],
+    [
+     -89.21302,
+     13.70388
+    ],
+    [
+     -89.21136,
+     13.70395
+    ],
+    [
+     -89.20976,
+     13.70351
+    ],
+    [
+     -89.20819,
+     13.70297
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Metrocentro - 25 Avenida Norte",
+   "landmark": "Siman, Metro Galerías y Siglo XXI hacia la 25 Av. Norte",
+   "coords": [
+    [
+     -89.20819,
+     13.70297
+    ],
+    [
+     -89.20566,
+     13.70257
+    ],
+    [
+     -89.20311,
+     13.70252
+    ],
+    [
+     -89.20073,
+     13.70347
+    ],
+    [
+     -89.19816,
+     13.7033
+    ],
+    [
+     -89.19559,
+     13.70308
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "25 Avenida Norte - Barrio Concepción",
+   "landmark": "Ingreso al Centro Histórico, hasta Barrio Concepción",
+   "coords": [
+    [
+     -89.19559,
+     13.70308
+    ],
+    [
+     -89.19258,
+     13.70282
+    ],
+    [
+     -89.1896,
+     13.70232
+    ],
+    [
+     -89.18663,
+     13.70179
+    ],
+    [
+     -89.18364,
+     13.70137
+    ],
+    [
+     -89.18074,
+     13.70065
+    ]
+   ]
+  }
+ ]
+}

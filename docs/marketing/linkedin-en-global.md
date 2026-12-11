@@ -59,11 +59,10 @@ A LinkedIn mention only works if you pick it from the menu: type `@` and the fir
 Tag at most 5–6 people per post; if you have more, tag the rest in the first comment.
 
 ## Images (in this order)
-1. `screenshots/collage-linkedin.png` (1080×1350): cover.
-2. `screenshots/06-ciudades.png`: the 14 host cities.
-3. `screenshots/05-alertas.png`: pick your days and hours.
-4. `screenshots/07-votar.png`: vote for your city.
+1. `screenshots/collage-linkedin-en.png` (1080×1350): cover.
+2. `screenshots/en/06-ciudades.png`: the 14 host cities.
+3. `screenshots/en/05-alertas.png`: pick your days and hours.
+4. `screenshots/en/07-votar.png`: vote for your city.
 
 ## Notes
-- Screenshots are in Spanish. If you want English ones, switch the app to EN and retake them (same routes).
 - Suggested first comment: "Which road in your city should be next? Vote at trabazon.lat/votar".

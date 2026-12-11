@@ -58,13 +58,11 @@ Thanks to @[ailabs-sv], @[fuentescreativas], @[irenehl], @[wmoralesdev] and @[ca
 | Hashtags | #Mobility #CommunityDriven #LatAm | #OpenSource #CivicTech #SupabaseBuilderDay |
 
 ## Images (in this order, one per lesson)
-1. `screenshots/collage-linkedin.png` (1080×1350): cover.
-2. `screenshots/05-alertas.png`: lesson 1, alerts on your schedule.
-3. `screenshots/02-tablero-reportar.png`: lesson 2, two-tap report.
-4. `screenshots/04-ranking.png`: lesson 3, points and leaderboard.
-5. `screenshots/03-mapa-3d.png`: the 3D map.
-
-Screenshots are in Spanish; for this audience English ones would be better (same routes with the app set to EN).
+1. `screenshots/collage-linkedin-en.png` (1080×1350): cover.
+2. `screenshots/en/05-alertas.png`: lesson 1, alerts on your schedule.
+3. `screenshots/en/02-tablero-reportar.png`: lesson 2, two-tap report.
+4. `screenshots/en/04-ranking.png`: lesson 3, points and leaderboard.
+5. `screenshots/en/03-mapa-3d.png`: the 3D map.
 
 ## LinkedIn mentions (how to tag them)
 

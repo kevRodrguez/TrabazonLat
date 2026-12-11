@@ -143,7 +143,7 @@ So at the @supabase Builder Day I built Jammed: live road status, reported by th
 ```
 
 📎 **Attach (1 image, in this order):**
-1. `docs/marketing/screenshots/01-landing.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/01-landing.png)
+1. `docs/marketing/screenshots/en/01-landing.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/en/01-landing.png)
    - Alt: Trabazón (Jammed) home screen on a phone: "Your road, reported by the people driving it."
 
 **2/7** · 173/280 characters
@@ -153,7 +153,7 @@ Every road is split into segments. Each one shows if it's flowing, slow, stopped
 ```
 
 📎 **Attach (1 image, in this order):**
-1. `docs/marketing/screenshots/02b-tablero.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/02b-tablero.png)
+1. `docs/marketing/screenshots/en/02b-tablero.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/en/02b-tablero.png)
    - Alt: Live board for Los Chorros road: map with segments T1 to T5 in green and status "Flowing".
 
 **3/7** · 180/280 characters
@@ -165,7 +165,7 @@ When 3 people confirm the same thing, the segment updates for everyone in real t
 ```
 
 📎 **Attach (1 image, in this order):**
-1. `docs/marketing/screenshots/02-tablero-reportar.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/02-tablero-reportar.png)
+1. `docs/marketing/screenshots/en/02-tablero-reportar.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/en/02-tablero-reportar.png)
    - Alt: "What did you see?" sheet with six buttons: crash, traffic, landslide, roadwork, closure, all clear.
 
 **4/7** · 224/280 characters
@@ -181,9 +181,9 @@ It's built to feel like a game, not a dashboard.
 ```
 
 📎 **Attach (2 images, in this order):**
-1. `docs/marketing/screenshots/05-alertas.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/05-alertas.png)
+1. `docs/marketing/screenshots/en/05-alertas.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/en/05-alertas.png)
    - Alt: Alerts screen: pick email or push, segments and alert types.
-2. `docs/marketing/screenshots/04-ranking.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/04-ranking.png)
+2. `docs/marketing/screenshots/en/04-ranking.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/en/04-ranking.png)
    - Alt: Weekly points leaderboard for a road segment and how to earn points.
 
 **5/7** · 228/280 characters
@@ -193,9 +193,9 @@ The Builder Day ran in 14 cities, so the app collects the toughest stretches of 
 ```
 
 📎 **Attach (2 images, in this order):**
-1. `docs/marketing/screenshots/03-mapa-3d.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/03-mapa-3d.png)
+1. `docs/marketing/screenshots/en/03-mapa-3d.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/en/03-mapa-3d.png)
    - Alt: 3D map of Los Chorros with real terrain and segments T1 to T5.
-2. `docs/marketing/screenshots/06-ciudades.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/06-ciudades.png)
+2. `docs/marketing/screenshots/en/06-ciudades.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/en/06-ciudades.png)
    - Alt: List of cities and active roads grouped by country.
 
 **6/7** · 184/280 characters
@@ -213,7 +213,7 @@ https://trabazon.lat/votar
 ```
 
 📎 **Attach (1 image, in this order):**
-1. `docs/marketing/screenshots/08-tarjeta-compartir.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/08-tarjeta-compartir.png)
+1. `docs/marketing/screenshots/en/08-tarjeta-compartir.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/en/08-tarjeta-compartir.png)
    - Alt: Share card: Los Chorros road, worst segment now "Flowing", live at trabazon.lat.
 
 **7/7** · 252/280 characters
@@ -241,7 +241,7 @@ https://trabazon.lat
 ```
 
 📎 **Adjuntar (1 imagen):**
-1. `docs/marketing/screenshots/collage-linkedin.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/collage-linkedin.png)
+1. `docs/marketing/screenshots/collage-linkedin-en.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/collage-linkedin-en.png)
    - Alt: Collage de Trabazón: mapa 3D, hoja para reportar y ranking de Chorritos, con trabazon.lat.
 
 ## Single post · English
@@ -259,7 +259,7 @@ https://trabazon.lat
 ```
 
 📎 **Attach (1 image):**
-1. `docs/marketing/screenshots/collage-linkedin.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/collage-linkedin.png)
+1. `docs/marketing/screenshots/collage-linkedin-en.png` · [raw](https://raw.githubusercontent.com/kevRodrguez/TrabazonLat/feature/marketing/docs/marketing/screenshots/collage-linkedin-en.png)
    - Alt: Trabazón (Jammed) collage: 3D map, report sheet and points leaderboard, with trabazon.lat.
 
 ## Ganchos alternativos (sustituyen al tuit 1; usan la misma imagen del tuit 1)

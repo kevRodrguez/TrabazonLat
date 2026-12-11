@@ -131,7 +131,7 @@ export function AlertsForm({ corridors, initialCorridorId }: { corridors: Corrid
               </button>
             ))}
           </div>
-          {wantsPush && push.state !== "on" && <p className="text-xs text-ink-soft">{t("alerts.pushHint")}</p>}
+          {wantsPush && push.state === "off" && <p className="text-xs text-ink-soft">{t("alerts.pushHint")}</p>}
         </div>
 
         {wantsEmail && <label className="flex flex-col gap-1.5">

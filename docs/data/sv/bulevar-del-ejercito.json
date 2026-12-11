@@ -1,0 +1,163 @@
+{
+ "slug": "bulevar-del-ejercito",
+ "name": "Bulevar del Ejército (CA-1)",
+ "km": 7.8,
+ "source": "OpenStreetMap via Overpass API (ways CA-1 \"Boulevard del Ejército\"; polilinea continua en un sentido, sentido oriente, Soyapango -> Ilopango); consultado 2026-12-11. Simplificado con Douglas-Peucker; nombres de tramos tomados de puntos de referencia de OSM cercanos; ODbL.",
+ "tramos": [
+  {
+   "position": 1,
+   "name": "La Chacra - Carril SITRAMSS",
+   "landmark": "Entrada por Colonia La Chacra hasta el carril del SITRAMSS",
+   "coords": [
+    [
+     -89.17541,
+     13.69965
+    ],
+    [
+     -89.17241,
+     13.6998
+    ],
+    [
+     -89.16943,
+     13.70028
+    ],
+    [
+     -89.16646,
+     13.70079
+    ],
+    [
+     -89.16346,
+     13.70115
+    ],
+    [
+     -89.16044,
+     13.70123
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "22 de Abril - Siman Soyapango",
+   "landmark": "Comunidad 22 de Abril y Colonia Santa María, hasta Siman",
+   "coords": [
+    [
+     -89.16044,
+     13.70123
+    ],
+    [
+     -89.15867,
+     13.70116
+    ],
+    [
+     -89.1569,
+     13.70097
+    ],
+    [
+     -89.15514,
+     13.70071
+    ],
+    [
+     -89.15341,
+     13.70033
+    ],
+    [
+     -89.15168,
+     13.69991
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Siman - Redondel La Oración",
+   "landmark": "Walmart Supercenter, Super Selectos y Redondel La Oración",
+   "coords": [
+    [
+     -89.15168,
+     13.69991
+    ],
+    [
+     -89.15016,
+     13.69957
+    ],
+    [
+     -89.14864,
+     13.69919
+    ],
+    [
+     -89.14712,
+     13.69882
+    ],
+    [
+     -89.1456,
+     13.69844
+    ],
+    [
+     -89.14408,
+     13.69805
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Redondel La Oración - Terminal Soyapango",
+   "landmark": "Rótulo de Soyapango y Terminal de Buses",
+   "coords": [
+    [
+     -89.14408,
+     13.69805
+    ],
+    [
+     -89.14207,
+     13.69753
+    ],
+    [
+     -89.14005,
+     13.69702
+    ],
+    [
+     -89.13803,
+     13.69653
+    ],
+    [
+     -89.13599,
+     13.69611
+    ],
+    [
+     -89.13394,
+     13.69575
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Terminal - Ilopango",
+   "landmark": "Hacia Ilopango y la 4a Avenida Norte",
+   "coords": [
+    [
+     -89.13394,
+     13.69575
+    ],
+    [
+     -89.12812,
+     13.69473
+    ],
+    [
+     -89.1223,
+     13.6947
+    ],
+    [
+     -89.11662,
+     13.69629
+    ],
+    [
+     -89.11093,
+     13.69785
+    ],
+    [
+     -89.10526,
+     13.69948
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "slug": "carretera-puerto-la-libertad",
+ "name": "Carretera al Puerto de La Libertad (CA-4)",
+ "km": 10.4,
+ "source": "OpenStreetMap via Overpass API (ways CA-4 \"Carretera Santa Tecla - Puerto de la Libertad\"; polilinea continua en un sentido, sentido Santa Tecla -> Zaragoza); consultado 2026-12-11. Simplificado con Douglas-Peucker; nombres de tramos tomados de puntos de referencia de OSM cercanos; ODbL.",
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Merliot - Redondel Utila",
+   "landmark": "Desde el Boulevard Merliot (Walmart) hasta el Redondel Utila",
+   "coords": [
+    [
+     -89.26421,
+     13.67048
+    ],
+    [
+     -89.26663,
+     13.66877
+    ],
+    [
+     -89.26963,
+     13.66787
+    ],
+    [
+     -89.27252,
+     13.66669
+    ],
+    [
+     -89.27507,
+     13.66491
+    ],
+    [
+     -89.27755,
+     13.66305
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Redondel Utila - Los Sueños",
+   "landmark": "Super Selectos La Joya y Las Palmas, hasta Residencial Los Sueños",
+   "coords": [
+    [
+     -89.27755,
+     13.66305
+    ],
+    [
+     -89.27855,
+     13.66184
+    ],
+    [
+     -89.27917,
+     13.65962
+    ],
+    [
+     -89.27858,
+     13.65788
+    ],
+    [
+     -89.27865,
+     13.65502
+    ],
+    [
+     -89.28129,
+     13.65334
+    ],
+    [
+     -89.28385,
+     13.64902
+    ],
+    [
+     -89.28417,
+     13.64785
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Los Sueños - Cantón Ayagualo",
+   "landmark": "Subida hacia Ayagualo y Colonia Monteverde",
+   "coords": [
+    [
+     -89.28417,
+     13.64785
+    ],
+    [
+     -89.28536,
+     13.64627
+    ],
+    [
+     -89.28583,
+     13.64363
+    ],
+    [
+     -89.28558,
+     13.64059
+    ],
+    [
+     -89.28498,
+     13.63812
+    ],
+    [
+     -89.28575,
+     13.63465
+    ],
+    [
+     -89.2848,
+     13.63038
+    ],
+    [
+     -89.28515,
+     13.62726
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Ayagualo - Gasolinera Tuscania",
+   "landmark": "Cantón El Barillo y gasolinera UNO Tuscania",
+   "coords": [
+    [
+     -89.28515,
+     13.62726
+    ],
+    [
+     -89.28525,
+     13.62597
+    ],
+    [
+     -89.28473,
+     13.62468
+    ],
+    [
+     -89.28436,
+     13.62239
+    ],
+    [
+     -89.28516,
+     13.61734
+    ],
+    [
+     -89.28491,
+     13.61468
+    ],
+    [
+     -89.28596,
+     13.61012
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Tuscania - Zaragoza",
+   "landmark": "Llegada a Zaragoza, Plaza Zaragoza y Super Selectos",
+   "coords": [
+    [
+     -89.28596,
+     13.61012
+    ],
+    [
+     -89.28577,
+     13.60915
+    ],
+    [
+     -89.28457,
+     13.60788
+    ],
+    [
+     -89.28415,
+     13.60627
+    ],
+    [
+     -89.28441,
+     13.60564
+    ],
+    [
+     -89.28553,
+     13.6049
+    ],
+    [
+     -89.28584,
+     13.60428
+    ],
+    [
+     -89.28544,
+     13.60241
+    ],
+    [
+     -89.28732,
+     13.59377
+    ],
+    [
+     -89.28718,
+     13.59018
+    ]
+   ]
+  }
+ ]
+}

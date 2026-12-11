@@ -78,3 +78,19 @@ Reducir consumo: refresco por demanda (solo corredores abiertos en los últimos 
 - Waze for Cities: https://support.google.com/waze/partners/answer/10453062
 - HERE: https://developer.here.com/pricing (no accesible por 403; cifras vía resúmenes de búsqueda)
 - 511 SF: https://511.org/open-data/traffic · 511NY: https://511ny.org/developers/doc · 511 Ontario: https://511on.ca/developers/doc · TfL: https://api.tfl.gov.uk/ · LTA: https://datamall.lta.gov.sg · Seúl: https://topis.seoul.go.kr/refRoom/openRefRoom_4.do
+
+---
+
+## Actualización (2026-12-11, tras decisiones del usuario)
+
+**Cláusula 11.4 de TomTom, leída del texto oficial** (docs.tomtom.com/legal/terms-and-conditions, última actualización 1 dic 2026):
+- Guardar o cachear resultados está **prohibido**, salvo caché en el *cliente* según las cabeceras `cache-control`, sin superar su edad máxima.
+- "Nada de la cláusula 11.4 permite cachear para **escalar resultados y servir a varios clientes o usuarios**."
+- 11.6.1 prohíbe crear con ese contenido una base de datos secundaria o derivada.
+- **Conclusión: la integración prevista (`ingest-traffic` → tabla `segment_traffic` → mostrar a todos) incumple los términos de TomTom.** Solo sería válido como pasarela en vivo por usuario (una llamada por visita, sin guardar), lo que agota los 20 K/mes casi de inmediato y no encaja con `recompute_segment_state`. **TomTom queda descartado como principal.**
+
+**San Salvador sí está fuera.** Además de TomTom, tampoco aparece en las tablas oficiales de cobertura de tráfico de **HERE** (docs.here.com/traffic-api, 7 países/regiones de América listadas, ninguna centroamericana) ni de **Azure Maps** (learn.microsoft.com/azure/azure-maps/traffic-coverage). Google y Mapbox quedan sin verificar, y ambos limitan guardar resultados.
+
+**Decisión del usuario:** solo plan gratuito, sin gasto; ciudades sin fuente → solo reportes de la comunidad.
+
+**Opción coherente con "gratis" y con los términos:** datos abiertos oficiales con licencia que permite reutilizar, solo para las ciudades que los publican (LTA Singapur con Singapore Open Data Licence, TfL Londres, 511NY, 511 SF Bay, 511 Ontario). Ninguna cubre San Salvador, CDMX, Santiago, Rosario ni Manta. Los términos de almacenamiento de cada una están sin verificar (ver tabla).

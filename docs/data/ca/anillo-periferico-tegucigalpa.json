@@ -1,0 +1,217 @@
+{
+ "source": "OpenStreetMap vía Overpass API (https://overpass-api.de), consulta 2026-12-11: ways highway=trunk name=\"Anillo Periférico\" (arco sur, un sentido, ~9.7 km). Real, simplificado con Douglas-Peucker; ODbL.",
+ "slug": "anillo-periferico-tegucigalpa",
+ "name": "Anillo Periférico (Tegucigalpa)",
+ "city": "Tegucigalpa",
+ "country": "Honduras",
+ "km": 9.7,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "El Guayabal - Agua Dulce",
+   "landmark": "Arranque del arco sur, cerca de El Guayabal",
+   "coords": [
+    [
+     -87.25479,
+     14.06136
+    ],
+    [
+     -87.25563,
+     14.06007
+    ],
+    [
+     -87.25583,
+     14.05893
+    ],
+    [
+     -87.2556,
+     14.05799
+    ],
+    [
+     -87.25379,
+     14.05483
+    ],
+    [
+     -87.25424,
+     14.04985
+    ],
+    [
+     -87.25366,
+     14.04855
+    ],
+    [
+     -87.25221,
+     14.04685
+    ],
+    [
+     -87.25037,
+     14.04599
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Agua Dulce - Las Hadas",
+   "landmark": "Barrio Agua Dulce y residencial Las Hadas",
+   "coords": [
+    [
+     -87.25037,
+     14.04599
+    ],
+    [
+     -87.24519,
+     14.04575
+    ],
+    [
+     -87.24472,
+     14.04571
+    ],
+    [
+     -87.24377,
+     14.04554
+    ],
+    [
+     -87.24278,
+     14.04522
+    ],
+    [
+     -87.24187,
+     14.04484
+    ],
+    [
+     -87.2348,
+     14.04155
+    ],
+    [
+     -87.23294,
+     14.04074
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Las Hadas - Perisur",
+   "landmark": "Plaza de Reyes, Toncontín y TICA Bus",
+   "coords": [
+    [
+     -87.23294,
+     14.04074
+    ],
+    [
+     -87.23157,
+     14.04059
+    ],
+    [
+     -87.2303,
+     14.041
+    ],
+    [
+     -87.2252,
+     14.04465
+    ],
+    [
+     -87.22271,
+     14.04501
+    ],
+    [
+     -87.22021,
+     14.04475
+    ],
+    [
+     -87.21933,
+     14.04481
+    ],
+    [
+     -87.21607,
+     14.04613
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Perisur - Colonia Satélite",
+   "landmark": "Plaza Loarque y colonia Satélite",
+   "coords": [
+    [
+     -87.21607,
+     14.04613
+    ],
+    [
+     -87.21443,
+     14.04707
+    ],
+    [
+     -87.2115,
+     14.04979
+    ],
+    [
+     -87.21089,
+     14.05011
+    ],
+    [
+     -87.2102,
+     14.0503
+    ],
+    [
+     -87.20455,
+     14.05125
+    ],
+    [
+     -87.20355,
+     14.05124
+    ],
+    [
+     -87.20241,
+     14.05086
+    ],
+    [
+     -87.19979,
+     14.04905
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Calpules - UTH",
+   "landmark": "Calpules, La Cañada y la Universidad Tecnológica de Honduras",
+   "coords": [
+    [
+     -87.19979,
+     14.04905
+    ],
+    [
+     -87.19778,
+     14.04821
+    ],
+    [
+     -87.19441,
+     14.04865
+    ],
+    [
+     -87.19331,
+     14.04851
+    ],
+    [
+     -87.19214,
+     14.04791
+    ],
+    [
+     -87.18994,
+     14.046
+    ],
+    [
+     -87.1887,
+     14.04538
+    ],
+    [
+     -87.18729,
+     14.04525
+    ],
+    [
+     -87.18531,
+     14.04581
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "source": "OpenStreetMap vía Overpass API (https://overpass-api.de), consulta 2026-12-11: ways highway=trunk name=\"Autopista General Cañas\" ref=1 (sentido Alajuela/Heredia → San José, ~6.2 km). Real, simplificado con Douglas-Peucker; ODbL.",
+ "slug": "autopista-general-canas",
+ "name": "Autopista General Cañas (Ruta 1)",
+ "city": "San José",
+ "country": "Costa Rica",
+ "km": 6.2,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Barreal - El Solar",
+   "landmark": "Arranque en Barreal de Heredia",
+   "coords": [
+    [
+     -84.14059,
+     9.97055
+    ],
+    [
+     -84.13738,
+     9.96884
+    ],
+    [
+     -84.13417,
+     9.96711
+    ],
+    [
+     -84.13098,
+     9.96536
+    ],
+    [
+     -84.12779,
+     9.96362
+    ],
+    [
+     -84.12459,
+     9.96188
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Plaza Uruka - Hospital México",
+   "landmark": "La Uruca: Plaza Uruka y Hospital México",
+   "coords": [
+    [
+     -84.12459,
+     9.96188
+    ],
+    [
+     -84.11883,
+     9.95874
+    ],
+    [
+     -84.1182,
+     9.95838
+    ],
+    [
+     -84.11778,
+     9.95808
+    ],
+    [
+     -84.11667,
+     9.95707
+    ],
+    [
+     -84.11637,
+     9.95673
+    ],
+    [
+     -84.11607,
+     9.95635
+    ],
+    [
+     -84.11414,
+     9.95359
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Hospital México - Plaza Daisy",
+   "landmark": "San José 2000 y Plaza Daisy",
+   "coords": [
+    [
+     -84.11414,
+     9.95359
+    ],
+    [
+     -84.11321,
+     9.95225
+    ],
+    [
+     -84.11228,
+     9.95092
+    ],
+    [
+     -84.11135,
+     9.94959
+    ],
+    [
+     -84.11043,
+     9.94825
+    ],
+    [
+     -84.10952,
+     9.9469
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Robledal - Monserrat",
+   "landmark": "Zona de Robledal y Monserrat, cerca de Circunvalación",
+   "coords": [
+    [
+     -84.10952,
+     9.9469
+    ],
+    [
+     -84.10916,
+     9.94637
+    ],
+    [
+     -84.10851,
+     9.94575
+    ],
+    [
+     -84.10767,
+     9.94521
+    ],
+    [
+     -84.10478,
+     9.94352
+    ],
+    [
+     -84.10431,
+     9.94327
+    ],
+    [
+     -84.10395,
+     9.94314
+    ],
+    [
+     -84.10359,
+     9.94307
+    ],
+    [
+     -84.10258,
+     9.94299
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "La Luisa - La Sabana",
+   "landmark": "Llegada a La Sabana, Plaza Vía América",
+   "coords": [
+    [
+     -84.10258,
+     9.94299
+    ],
+    [
+     -84.10068,
+     9.94288
+    ],
+    [
+     -84.10011,
+     9.94276
+    ],
+    [
+     -84.09973,
+     9.94263
+    ],
+    [
+     -84.09946,
+     9.94248
+    ],
+    [
+     -84.09893,
+     9.94199
+    ],
+    [
+     -84.09862,
+     9.94143
+    ],
+    [
+     -84.09847,
+     9.94078
+    ],
+    [
+     -84.09836,
+     9.93799
+    ]
+   ]
+  }
+ ]
+}

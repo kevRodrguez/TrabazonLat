@@ -1,0 +1,165 @@
+{
+ "source": "OpenStreetMap vía Overpass API (https://overpass-api.de), consulta 2026-12-11: ways highway=trunk ref=\"NIC-4\" \"Carretera Managua - Masaya\" (sentido Masaya → Managua, ~7.5 km). Real, simplificado con Douglas-Peucker; ODbL.",
+ "slug": "carretera-masaya-managua",
+ "name": "Carretera a Masaya",
+ "city": "Managua",
+ "country": "Nicaragua",
+ "km": 7.5,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Plaza El Progreso - Plaza Veracruz",
+   "landmark": "Arranque en Plaza El Progreso, hacia Plaza Veracruz",
+   "coords": [
+    [
+     -86.20296,
+     12.05579
+    ],
+    [
+     -86.20515,
+     12.05821
+    ],
+    [
+     -86.20736,
+     12.06063
+    ],
+    [
+     -86.20955,
+     12.06305
+    ],
+    [
+     -86.21175,
+     12.06547
+    ],
+    [
+     -86.21395,
+     12.06789
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Plaza Veracruz - Plaza Conray",
+   "landmark": "Plaza Britania y Plaza Conray",
+   "coords": [
+    [
+     -86.21395,
+     12.06789
+    ],
+    [
+     -86.21602,
+     12.07018
+    ],
+    [
+     -86.21809,
+     12.07248
+    ],
+    [
+     -86.22015,
+     12.07477
+    ],
+    [
+     -86.22223,
+     12.07706
+    ],
+    [
+     -86.22431,
+     12.07934
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Bosques de Santa María - Hospital Vivian Pellas",
+   "landmark": "Universidad Católica y Hospital Metropolitano Vivian Pellas",
+   "coords": [
+    [
+     -86.22431,
+     12.07934
+    ],
+    [
+     -86.22616,
+     12.08134
+    ],
+    [
+     -86.228,
+     12.08335
+    ],
+    [
+     -86.22983,
+     12.08537
+    ],
+    [
+     -86.23166,
+     12.08739
+    ],
+    [
+     -86.2335,
+     12.0894
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Hospital Vivian Pellas - Las Colinas",
+   "landmark": "Madrid, Palmira y Shopping Center Las Colinas",
+   "coords": [
+    [
+     -86.2335,
+     12.0894
+    ],
+    [
+     -86.23521,
+     12.09129
+    ],
+    [
+     -86.23691,
+     12.09317
+    ],
+    [
+     -86.23862,
+     12.09506
+    ],
+    [
+     -86.24033,
+     12.09694
+    ],
+    [
+     -86.24203,
+     12.09883
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Las Colinas - Rotonda Jean Paul Genie",
+   "landmark": "Galerías Santo Domingo y Rotonda Jean Paul Genie",
+   "coords": [
+    [
+     -86.24203,
+     12.09883
+    ],
+    [
+     -86.24338,
+     12.1003
+    ],
+    [
+     -86.24472,
+     12.10177
+    ],
+    [
+     -86.24607,
+     12.10325
+    ],
+    [
+     -86.24739,
+     12.10474
+    ],
+    [
+     -86.24859,
+     12.1063
+    ]
+   ]
+  }
+ ]
+}

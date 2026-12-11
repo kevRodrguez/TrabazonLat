@@ -1,0 +1,217 @@
+{
+ "source": "OpenStreetMap vía Overpass API (https://overpass-api.de), consulta 2026-12-11: ways highway=trunk name=\"Bulevar Fuerzas Armadas\" ref CA-6 (oriente→poniente) + CA-5, unidos en un solo sentido (~12 km). Real, simplificado con Douglas-Peucker; ODbL.",
+ "slug": "bulevar-fuerzas-armadas-tegucigalpa",
+ "name": "Bulevar Fuerzas Armadas",
+ "city": "Tegucigalpa",
+ "country": "Honduras",
+ "km": 12.0,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Villas del Sol - UPNFM",
+   "landmark": "Centro Comercial Villas del Sol y la Universidad Pedagógica",
+   "coords": [
+    [
+     -87.16918,
+     14.06448
+    ],
+    [
+     -87.16989,
+     14.06481
+    ],
+    [
+     -87.17132,
+     14.06504
+    ],
+    [
+     -87.17206,
+     14.06542
+    ],
+    [
+     -87.17524,
+     14.07021
+    ],
+    [
+     -87.17837,
+     14.07243
+    ],
+    [
+     -87.18091,
+     14.07488
+    ],
+    [
+     -87.18219,
+     14.07525
+    ],
+    [
+     -87.18665,
+     14.0751
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "UPNFM - Cascadas Mall",
+   "landmark": "Plaza Miraflores, Cascadas Mall y La Granja",
+   "coords": [
+    [
+     -87.18665,
+     14.0751
+    ],
+    [
+     -87.1886,
+     14.07469
+    ],
+    [
+     -87.18976,
+     14.07469
+    ],
+    [
+     -87.19362,
+     14.07614
+    ],
+    [
+     -87.19772,
+     14.07642
+    ],
+    [
+     -87.1985,
+     14.07618
+    ],
+    [
+     -87.20482,
+     14.07219
+    ],
+    [
+     -87.20587,
+     14.07187
+    ],
+    [
+     -87.20721,
+     14.07194
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Metromall - Tiloarque",
+   "landmark": "Metromall, Plaza Millenium y estación de buses Tiloarque",
+   "coords": [
+    [
+     -87.20721,
+     14.07194
+    ],
+    [
+     -87.21204,
+     14.07227
+    ],
+    [
+     -87.21297,
+     14.07279
+    ],
+    [
+     -87.21368,
+     14.07521
+    ],
+    [
+     -87.21607,
+     14.07851
+    ],
+    [
+     -87.21758,
+     14.08145
+    ],
+    [
+     -87.21808,
+     14.08466
+    ],
+    [
+     -87.21922,
+     14.08546
+    ],
+    [
+     -87.2205,
+     14.08553
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Colonia San Francisco - Plaza San Pedro",
+   "landmark": "Centro Comercial San Francisco hasta Plaza San Pedro",
+   "coords": [
+    [
+     -87.2205,
+     14.08553
+    ],
+    [
+     -87.22517,
+     14.08521
+    ],
+    [
+     -87.22966,
+     14.08681
+    ],
+    [
+     -87.23381,
+     14.08717
+    ],
+    [
+     -87.23804,
+     14.08951
+    ],
+    [
+     -87.23869,
+     14.0907
+    ],
+    [
+     -87.23897,
+     14.0929
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Centro América - El Carrizal",
+   "landmark": "Colonia Centro América hacia El Carrizal y Zona Norte",
+   "coords": [
+    [
+     -87.23897,
+     14.0929
+    ],
+    [
+     -87.23927,
+     14.09484
+    ],
+    [
+     -87.24057,
+     14.09819
+    ],
+    [
+     -87.2412,
+     14.10345
+    ],
+    [
+     -87.24163,
+     14.10403
+    ],
+    [
+     -87.24403,
+     14.10583
+    ],
+    [
+     -87.24541,
+     14.108
+    ],
+    [
+     -87.24705,
+     14.10997
+    ],
+    [
+     -87.24807,
+     14.11156
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "source": "OpenStreetMap vía Overpass API (https://overpass-api.de), consulta 2026-12-11: ways highway=trunk name=\"Calzada Roosevelt\" ref=\"CA-1 Occ\" (sentido El Trébol → Mixco). Real, simplificado con Douglas-Peucker; ODbL. Nombres de tramos tomados de comercios, hospitales y colonias de OSM a menos de 600 m.",
+ "slug": "calzada-roosevelt-guatemala",
+ "name": "Calzada Roosevelt (CA-1 Occ)",
+ "city": "Ciudad de Guatemala",
+ "country": "Guatemala",
+ "km": 7.4,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "El Trébol - Hospital Roosevelt",
+   "landmark": "Salida de El Trébol, junto al INCAN y el Hospital Roosevelt",
+   "coords": [
+    [
+     -90.53504,
+     14.61319
+    ],
+    [
+     -90.53551,
+     14.61385
+    ],
+    [
+     -90.5359,
+     14.61465
+    ],
+    [
+     -90.5363,
+     14.61503
+    ],
+    [
+     -90.53919,
+     14.61627
+    ],
+    [
+     -90.54,
+     14.61674
+    ],
+    [
+     -90.54088,
+     14.61739
+    ],
+    [
+     -90.54236,
+     14.61806
+    ],
+    [
+     -90.54652,
+     14.62033
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Hospital Roosevelt - Tikal Futura",
+   "landmark": "Zona de Miraflores: Tikal Futura, Gran Vía y Mega Centro",
+   "coords": [
+    [
+     -90.54652,
+     14.62033
+    ],
+    [
+     -90.54879,
+     14.62156
+    ],
+    [
+     -90.55107,
+     14.62278
+    ],
+    [
+     -90.55334,
+     14.624
+    ],
+    [
+     -90.55562,
+     14.62523
+    ],
+    [
+     -90.55789,
+     14.62645
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Utatlán - Colonia Toledo",
+   "landmark": "Entre Utatlán y Korea Town, subida hacia Mixco",
+   "coords": [
+    [
+     -90.55789,
+     14.62645
+    ],
+    [
+     -90.56049,
+     14.62785
+    ],
+    [
+     -90.56308,
+     14.62926
+    ],
+    [
+     -90.56568,
+     14.63066
+    ],
+    [
+     -90.56827,
+     14.63206
+    ],
+    [
+     -90.57092,
+     14.63336
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Lomas de Cotió - Plaza Madero",
+   "landmark": "Colonia Alvarado, Plaza Madero y Eskala Roosevelt",
+   "coords": [
+    [
+     -90.57092,
+     14.63336
+    ],
+    [
+     -90.57173,
+     14.63362
+    ],
+    [
+     -90.5722,
+     14.63373
+    ],
+    [
+     -90.57289,
+     14.63385
+    ],
+    [
+     -90.57339,
+     14.6339
+    ],
+    [
+     -90.57419,
+     14.63392
+    ],
+    [
+     -90.5776,
+     14.63412
+    ],
+    [
+     -90.57939,
+     14.63418
+    ],
+    [
+     -90.58478,
+     14.6345
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Plaza Los Rosales - Molino de las Flores",
+   "landmark": "Última parte antes de entrar a Mixco",
+   "coords": [
+    [
+     -90.58478,
+     14.6345
+    ],
+    [
+     -90.58743,
+     14.63463
+    ],
+    [
+     -90.59008,
+     14.63477
+    ],
+    [
+     -90.59273,
+     14.63491
+    ],
+    [
+     -90.59537,
+     14.63507
+    ],
+    [
+     -90.59802,
+     14.63524
+    ]
+   ]
+  }
+ ]
+}

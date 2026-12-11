@@ -37,6 +37,14 @@ export type Database = {
           { foreignKeyName: "corridors_region_id_fkey"; columns: ["region_id"]; isOneToOne: false; referencedRelation: "regions"; referencedColumns: ["id"] },
         ];
       };
+      favorite_segments: {
+        Row: { created_at: string; position: number; segment_id: string; user_id: string };
+        Insert: { created_at?: string; position?: number; segment_id: string; user_id?: string };
+        Update: { created_at?: string; position?: number; segment_id?: string; user_id?: string };
+        Relationships: [
+          { foreignKeyName: "favorite_segments_segment_id_fkey"; columns: ["segment_id"]; isOneToOne: false; referencedRelation: "segments"; referencedColumns: ["id"] },
+        ];
+      };
       regions: {
         Row: { country: string; id: string; name: string; timezone: string };
         Insert: { country: string; id?: string; name: string; timezone?: string };

@@ -1,12 +1,19 @@
-import type { ReactNode } from "react";
+"use client";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { SegmentPattern } from "@/components/patterns/SegmentPattern";
+import { useT } from "@/lib/i18n/client";
 
-/**
- * HUECO para el detalle de un tramo (debajo de "Reportes vigentes").
- * La sesión "patterns" pone aquí su componente de patrones por hora, p. ej.:
- *   return <HourlyPattern segmentId={segmentId} />;
- * Es el único archivo que necesita tocar para insertarlo en el tablero.
- */
-export function SegmentExtra({ segmentId }: { segmentId: string }): ReactNode {
-  void segmentId;
-  return null;
+/** Pie del detalle de un tramo: patrones por hora (módulo patterns) y enlace a la vista del corredor. */
+export function SegmentExtra({ segmentId }: { segmentId: string }) {
+  const { t } = useT();
+  const base = usePathname().replace(/\/$/, "");
+  return (
+    <div className="mt-3 flex flex-col gap-2">
+      <SegmentPattern segmentId={segmentId} />
+      <Link href={`${base}/patrones`} className="label self-start rounded-full px-2 py-2 underline underline-offset-4">
+        {t("patterns.link")}
+      </Link>
+    </div>
+  );
 }

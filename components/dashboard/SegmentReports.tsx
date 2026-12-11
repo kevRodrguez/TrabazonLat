@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { createClient } from "@/lib/supabase/client";
 import { useT } from "@/lib/i18n/client";
 import { TYPE_EMOJI, type ReportType } from "@/lib/status";
@@ -8,7 +8,8 @@ import { minutesSince } from "./ui";
 type Row = { id: string; type: ReportType; created_at: string };
 
 /** Reportes vigentes de un tramo con "¿Sigue ahí?" (upsert en report_votes). */
-export function SegmentReports({ segmentId, tick, now }: { segmentId: string; tick: number; now: number }) {
+/** `extra`: hueco al pie del detalle del tramo (ver SegmentExtra.tsx, módulo patterns). */
+export function SegmentReports({ segmentId, tick, now, extra }: { segmentId: string; tick: number; now: number; extra?: ReactNode }) {
   const { t } = useT();
   const [rows, setRows] = useState<Row[] | null>(null);
   const [voted, setVoted] = useState<Set<string>>(new Set());
@@ -60,6 +61,7 @@ export function SegmentReports({ segmentId, tick, now }: { segmentId: string; ti
           </div>
         );
       })}
+      {extra}
     </section>
   );
 }

@@ -174,6 +174,9 @@ export async function Cities({ cities }: { cities: CityCorridor[] }) {
         <p className="flex items-center gap-2 text-[17px] text-[#3A332C]"><SupabaseLogo size={22} className="shrink-0" />{t("landing.cities.subtitle")}</p>
       </div>
       <CitySelect options={options} />
+      <Link href="/votar" className="press flex min-h-12 items-center justify-center rounded-2xl border-[2.5px] border-ink bg-white px-5 py-2 text-center text-base font-extrabold shadow-[0_4px_0_#1A1613] sm:self-start">
+        🗳️ {t("landing.cities.vote")}
+      </Link>
       <div className="flex flex-col gap-3">
         {cities.map((c) => (
           <Link key={c.slug} href={`/c/${c.slug}`} className={`${CARD} press flex flex-wrap items-center gap-4 rounded-[28px] px-[22px] py-[18px] ${c.isSample ? "bg-white" : "bg-lime"}`}>

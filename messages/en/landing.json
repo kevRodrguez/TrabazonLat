@@ -16,8 +16,6 @@
   "ctaCities": "Pick a city",
   "cardTitle": "Los Chorros, now",
   "live": "LIVE",
-  "liveSample": "LIVE",
-  "demoTag": "SAMPLE",
   "monitor": "We monitor the most important highways in the 14 Supabase Builder Day cities",
   "monitorCount": "{n} already live"
  },
@@ -60,7 +58,8 @@
   "selectPlaceholder": "Select a city…",
   "soonShort": "soon",
   "allCities": "San Salvador|Ciudad de México|Austin|Santiago|Manta|Rosario|Nueva York|Toronto|San Francisco|Londres|Seúl|Singapur|Peshawar|Nuakchot",
-  "allLabels": "San Salvador|Mexico City|Austin|Santiago|Manta|Rosario|New York|Toronto|San Francisco|London|Seoul|Singapore|Peshawar|Nouakchott"
+  "allLabels": "San Salvador|Mexico City|Austin|Santiago|Manta|Rosario|New York|Toronto|San Francisco|London|Seoul|Singapore|Peshawar|Nouakchott",
+  "vote": "Your city or road not here? Vote for it"
  },
  "footer": {
   "never": "Never report while driving.",

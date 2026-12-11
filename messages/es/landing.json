@@ -16,8 +16,6 @@
   "ctaCities": "Elegir ciudad",
   "cardTitle": "Los Chorros, ahora",
   "live": "EN VIVO",
-  "liveSample": "EN VIVO",
-  "demoTag": "EJEMPLO",
   "monitor": "Monitoreamos las carreteras más importantes de las 14 ciudades del Supabase Builder Day",
   "monitorCount": "{n} ya activas"
  },
@@ -60,7 +58,8 @@
   "selectPlaceholder": "Selecciona una ciudad…",
   "soonShort": "pronto",
   "allCities": "San Salvador|Ciudad de México|Austin|Santiago|Manta|Rosario|Nueva York|Toronto|San Francisco|Londres|Seúl|Singapur|Peshawar|Nuakchot",
-  "allLabels": "San Salvador|Ciudad de México|Austin|Santiago|Manta|Rosario|Nueva York|Toronto|San Francisco|Londres|Seúl|Singapur|Peshawar|Nuakchot"
+  "allLabels": "San Salvador|Ciudad de México|Austin|Santiago|Manta|Rosario|Nueva York|Toronto|San Francisco|Londres|Seúl|Singapur|Peshawar|Nuakchot",
+  "vote": "¿No está tu ciudad o carretera? Vota por ella"
  },
  "footer": {
   "never": "Nunca reportes manejando.",

@@ -1,0 +1,209 @@
+{
+ "source": "OpenStreetMap vía Overpass API (https://overpass-api.de), consulta 2026-12-11: ways highway=primary name=\"Carretera Transístmica\" ref=3 oneway=yes (primeros 10 km hacia Panamá Norte). Real, simplificado con Douglas-Peucker; ODbL.",
+ "slug": "transistmica-panama",
+ "name": "Carretera Transístmica",
+ "city": "Ciudad de Panamá",
+ "country": "Panamá",
+ "km": 10.0,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Panamá Plaza - Plaza Ágora",
+   "landmark": "Arranque en Panamá Plaza y Plaza Ágora",
+   "coords": [
+    [
+     -79.52446,
+     9.00049
+    ],
+    [
+     -79.51912,
+     9.00777
+    ],
+    [
+     -79.5182,
+     9.00923
+    ],
+    [
+     -79.51774,
+     9.01065
+    ],
+    [
+     -79.51758,
+     9.01144
+    ],
+    [
+     -79.51741,
+     9.01445
+    ],
+    [
+     -79.51726,
+     9.01519
+    ],
+    [
+     -79.51735,
+     9.01579
+    ],
+    [
+     -79.51733,
+     9.0164
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Central Plaza - La Gran Estación",
+   "landmark": "Central Plaza y la terminal de San Miguelito",
+   "coords": [
+    [
+     -79.51733,
+     9.0164
+    ],
+    [
+     -79.51706,
+     9.01867
+    ],
+    [
+     -79.51662,
+     9.0198
+    ],
+    [
+     -79.51587,
+     9.021
+    ],
+    [
+     -79.51401,
+     9.02261
+    ],
+    [
+     -79.5105,
+     9.02431
+    ],
+    [
+     -79.50835,
+     9.02628
+    ],
+    [
+     -79.50742,
+     9.02748
+    ],
+    [
+     -79.50664,
+     9.02966
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Hospital San Miguel Arcángel - Los Andes No.1",
+   "landmark": "Hospital Integrado San Miguel Arcángel hasta Los Andes No.1",
+   "coords": [
+    [
+     -79.50664,
+     9.02966
+    ],
+    [
+     -79.50549,
+     9.03309
+    ],
+    [
+     -79.50548,
+     9.03498
+    ],
+    [
+     -79.50771,
+     9.03825
+    ],
+    [
+     -79.50835,
+     9.04027
+    ],
+    [
+     -79.50822,
+     9.04207
+    ],
+    [
+     -79.50706,
+     9.04535
+    ],
+    [
+     -79.50697,
+     9.04645
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Los Andes Mall - Tinajita",
+   "landmark": "Los Andes Mall, Mallorca Park y Tinajita",
+   "coords": [
+    [
+     -79.50697,
+     9.04645
+    ],
+    [
+     -79.50725,
+     9.04734
+    ],
+    [
+     -79.50924,
+     9.05063
+    ],
+    [
+     -79.50947,
+     9.05127
+    ],
+    [
+     -79.50924,
+     9.05674
+    ],
+    [
+     -79.5099,
+     9.05995
+    ],
+    [
+     -79.5099,
+     9.062
+    ],
+    [
+     -79.51022,
+     9.06287
+    ],
+    [
+     -79.51071,
+     9.06346
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "San Isidro - Milla 8",
+   "landmark": "Salida hacia Milla 8 y Panamá Norte",
+   "coords": [
+    [
+     -79.51071,
+     9.06346
+    ],
+    [
+     -79.51695,
+     9.06643
+    ],
+    [
+     -79.51927,
+     9.06962
+    ],
+    [
+     -79.52081,
+     9.07082
+    ],
+    [
+     -79.5229,
+     9.07203
+    ],
+    [
+     -79.52418,
+     9.07423
+    ]
+   ]
+  }
+ ]
+}

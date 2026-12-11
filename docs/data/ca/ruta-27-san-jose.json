@@ -1,0 +1,213 @@
+{
+ "source": "OpenStreetMap vía Overpass API (https://overpass-api.de), consulta 2026-12-11: ways highway=trunk name=\"Autopista Próspero Fernández\" ref=27 (sentido Santa Ana → San José, ~9.6 km). Real, simplificado con Douglas-Peucker; ODbL.",
+ "slug": "ruta-27-san-jose",
+ "name": "Ruta 27 (Santa Ana - San José)",
+ "city": "San José",
+ "country": "Costa Rica",
+ "km": 9.6,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Santa Ana - Río Oro",
+   "landmark": "Santa Ana: Trade Center, Río Oro y Plaza Obelisco",
+   "coords": [
+    [
+     -84.21712,
+     9.93665
+    ],
+    [
+     -84.21483,
+     9.93681
+    ],
+    [
+     -84.21194,
+     9.93715
+    ],
+    [
+     -84.2084,
+     9.93783
+    ],
+    [
+     -84.20532,
+     9.93866
+    ],
+    [
+     -84.20302,
+     9.93942
+    ],
+    [
+     -84.20189,
+     9.93983
+    ],
+    [
+     -84.19949,
+     9.94085
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Forum - Pozos",
+   "landmark": "Forum y Pozos, junto a Clínica Bíblica",
+   "coords": [
+    [
+     -84.19949,
+     9.94085
+    ],
+    [
+     -84.1942,
+     9.94308
+    ],
+    [
+     -84.19243,
+     9.94377
+    ],
+    [
+     -84.18712,
+     9.94598
+    ],
+    [
+     -84.18574,
+     9.94652
+    ],
+    [
+     -84.18494,
+     9.94669
+    ],
+    [
+     -84.18435,
+     9.94671
+    ],
+    [
+     -84.18382,
+     9.94668
+    ],
+    [
+     -84.18243,
+     9.9464
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Gavilanes - Villa Real",
+   "landmark": "Gavilanes y Eco Plaza Villa Real",
+   "coords": [
+    [
+     -84.18243,
+     9.9464
+    ],
+    [
+     -84.18026,
+     9.94647
+    ],
+    [
+     -84.17731,
+     9.9482
+    ],
+    [
+     -84.17586,
+     9.94834
+    ],
+    [
+     -84.17426,
+     9.94741
+    ],
+    [
+     -84.17314,
+     9.94503
+    ],
+    [
+     -84.17188,
+     9.94389
+    ],
+    [
+     -84.16942,
+     9.94344
+    ],
+    [
+     -84.16727,
+     9.94422
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Herrera - Multiplaza Escazú",
+   "landmark": "Herrera y Trivium hacia Escazú",
+   "coords": [
+    [
+     -84.16727,
+     9.94422
+    ],
+    [
+     -84.16188,
+     9.94703
+    ],
+    [
+     -84.15994,
+     9.94767
+    ],
+    [
+     -84.15872,
+     9.94788
+    ],
+    [
+     -84.15633,
+     9.94787
+    ],
+    [
+     -84.15431,
+     9.94744
+    ],
+    [
+     -84.15255,
+     9.94671
+    ],
+    [
+     -84.15046,
+     9.94538
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Multiplaza Escazú - Avenida Escazú",
+   "landmark": "Multiplaza, Plaza Tempo y Avenida Escazú",
+   "coords": [
+    [
+     -84.15046,
+     9.94538
+    ],
+    [
+     -84.14837,
+     9.94391
+    ],
+    [
+     -84.14521,
+     9.94159
+    ],
+    [
+     -84.14389,
+     9.94073
+    ],
+    [
+     -84.14298,
+     9.9402
+    ],
+    [
+     -84.14229,
+     9.93987
+    ],
+    [
+     -84.14088,
+     9.93926
+    ],
+    [
+     -84.13787,
+     9.93821
+    ]
+   ]
+  }
+ ]
+}

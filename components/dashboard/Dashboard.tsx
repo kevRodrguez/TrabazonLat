@@ -10,11 +10,15 @@ import { ChorritosButton } from "@/components/ranking/ChorritosButton";
 import { useAnonSession } from "@/hooks/useAnonSession";
 import { useCorridorLive } from "@/hooks/useCorridorLive";
 import { useGeoSegment } from "@/hooks/useGeoSegment";
+import { useMyRoute } from "@/hooks/useMyRoute";
+import { MyRouteCard } from "@/components/my-route/MyRouteCard";
+import { StarButton } from "@/components/my-route/StarButton";
 import type { CorridorInfo, SegmentView } from "@/lib/corridor";
 import { CANONICAL_SITE_URL } from "@/lib/site-url";
 import { STATUS_COLOR, STATUS_RANK, type ReportType } from "@/lib/status";
 import { ReportSheet } from "./ReportSheet";
 import { SegmentReports } from "./SegmentReports";
+import { SegmentExtra } from "./SegmentExtra";
 import { STATUS_SOFT, minutesSince } from "./ui";
 
 const CorridorMap = dynamic(() => import("@/components/map/CorridorMap").then((m) => m.CorridorMap), {
@@ -29,6 +33,10 @@ export function Dashboard({ corridor, initialSegments, reportSegmentId }: { corr
   const { user } = useAnonSession();
   const { segments, live, pulsing, reportsTick, refetch } = useCorridorLive(corridor.id, initialSegments);
   const geo = useGeoSegment(corridor.id);
+  const myRoute = useMyRoute();
+  const mine = useMemo(() => segments.filter((s) => myRoute.ids.includes(s.id)), [segments, myRoute.ids]);
+  const allIds = useMemo(() => segments.map((s) => s.id), [segments]);
+  const corridorSaved = allIds.length > 0 && allIds.every((id) => myRoute.ids.includes(id));
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [expanded, setExpanded] = useState(false);
   const [sheetOpen, setSheetOpen] = useState(!!reportSegmentId);
@@ -66,6 +74,17 @@ export function Dashboard({ corridor, initialSegments, reportSegmentId }: { corr
   function select(id: string) {
     setSelectedId((cur) => (cur === id ? null : id));
     window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function toggleStar(id: string) {
+    const on = myRoute.has(id);
+    myRoute.toggle(id);
+    showToast({ kind: "info", text: t(on ? "myroute.removed" : "myroute.saved") });
+  }
+
+  function toggleCorridorStar() {
+    myRoute.toggleAll(allIds);
+    showToast({ kind: "info", text: t(corridorSaved ? "myroute.removed" : "myroute.saved") });
   }
 
   function openSheet() {
@@ -160,6 +179,20 @@ export function Dashboard({ corridor, initialSegments, reportSegmentId }: { corr
       </header>
       <div className="flex justify-end"><LanguageToggle /></div>
 
+      {mine.length > 0 && (
+        <MyRouteCard
+          items={mine}
+          now={now}
+          pulsing={pulsing}
+          onSelect={select}
+          footer={
+            <Link href="/mi-ruta" className="flex min-h-11 items-center justify-center text-[13px] font-extrabold underline">
+              {t("myroute.seeAll")}
+            </Link>
+          }
+        />
+      )}
+
       <section className="relative overflow-hidden rounded-[28px] border-[2.5px] border-ink bg-ink shadow-[0_5px_0_#000]">
         <CorridorMap slug={corridor.slug} segments={segments} selectedId={selectedId} onSelect={setSelectedId} userSegmentId={geo.segmentId} variant="card" />
 
@@ -202,13 +235,20 @@ export function Dashboard({ corridor, initialSegments, reportSegmentId }: { corr
         </div>
       </section>
 
-      {selectedId && <SegmentReports segmentId={selectedId} tick={reportsTick} now={now} />}
+      {selectedId && <SegmentReports segmentId={selectedId} tick={reportsTick} now={now} extra={<SegmentExtra segmentId={selectedId} />} />}
 
       <div className="flex items-center justify-between gap-2">
         <h2 className="display text-xl">{expanded ? t("dashboard.listAll") : t("dashboard.listMine")}</h2>
-        <button type="button" onClick={() => setExpanded((e) => !e)} aria-expanded={expanded} className="h-10 rounded-full bg-ink px-3.5 text-[13px] font-extrabold text-cream">
-          {expanded ? t("dashboard.seeLess") : t("dashboard.seeMore")}
-        </button>
+        <div className="flex items-center gap-2">
+          <StarButton
+            on={corridorSaved}
+            onClick={toggleCorridorStar}
+            label={t(corridorSaved ? "myroute.unsaveCorridor" : "myroute.saveCorridor", { corridor: corridor.name })}
+          />
+          <button type="button" onClick={() => setExpanded((e) => !e)} aria-expanded={expanded} className="h-11 rounded-full bg-ink px-3.5 text-[13px] font-extrabold text-cream">
+            {expanded ? t("dashboard.seeLess") : t("dashboard.seeMore")}
+          </button>
+        </div>
       </div>
 
       <ul className="flex flex-col gap-2.5">
@@ -218,13 +258,13 @@ export function Dashboard({ corridor, initialSegments, reportSegmentId }: { corr
             ? `${t(`common.reportType.${s.top_type}`)} · ${t(s.report_count === 1 ? "dashboard.reportsOne" : "dashboard.reportsMany", { n: s.report_count })}`
             : s.landmark ?? t(`common.statusHint.${s.status}`);
           return (
-            <li key={s.id}>
+            <li key={s.id} className="flex items-center gap-2">
               <button
                 type="button"
                 onClick={() => select(s.id)}
                 aria-pressed={sel}
                 aria-label={t("dashboard.viewOnMap", { segment: s.name })}
-                className={`flex w-full items-center gap-3 rounded-[22px] border-[2.5px] border-ink py-2 pr-3 pl-2 text-left shadow-[0_3px_0_#1A1613] transition-colors ${sel ? "bg-lime" : "bg-white"} ${pulsing.has(s.id) ? "animate-pulse ring-4 ring-lime" : ""}`}
+                className={`flex min-w-0 flex-1 items-center gap-3 rounded-[22px] border-[2.5px] border-ink py-2 pr-3 pl-2 text-left shadow-[0_3px_0_#1A1613] transition-colors ${sel ? "bg-lime" : "bg-white"} ${pulsing.has(s.id) ? "animate-pulse ring-4 ring-lime" : ""}`}
               >
                 <span className="flex size-[52px] flex-none items-center justify-center rounded-2xl" style={{ background: STATUS_SOFT[s.status] }}>
                   <Mascot status={s.status} size={42} title={t(`common.status.${s.status}`)} />
@@ -243,6 +283,11 @@ export function Dashboard({ corridor, initialSegments, reportSegmentId }: { corr
                   {s.top_type && s.status !== "fluido" && <span className="text-[11px] font-bold text-ink-soft">{t(`common.confidence.${s.confidence}`)}</span>}
                 </span>
               </button>
+              <StarButton
+                on={myRoute.has(s.id)}
+                onClick={() => toggleStar(s.id)}
+                label={t(myRoute.has(s.id) ? "myroute.unsave" : "myroute.save", { segment: s.name })}
+              />
             </li>
           );
         })}

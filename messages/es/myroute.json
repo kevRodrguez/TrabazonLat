@@ -1,0 +1,30 @@
+{
+  "title": "Mi ruta",
+  "save": "Guardar {segment} en Mi ruta",
+  "unsave": "Quitar {segment} de Mi ruta",
+  "saveCorridor": "Guardar todo {corridor} en Mi ruta",
+  "unsaveCorridor": "Quitar {corridor} de Mi ruta",
+  "saved": "Guardado en Mi ruta ⭐",
+  "removed": "Quitado de Mi ruta",
+  "summaryAllClear": "Tu ruta: todo fluido 🎉",
+  "summaryNoData": "Tu ruta: sin reportes todavía",
+  "summaryBad": "Tu ruta: {status} en {segment}",
+  "summaryMore": "{text} (+{n} más)",
+  "state": {
+    "lento": "lenta",
+    "detenido": "detenida",
+    "cerrado": "cerrada"
+  },
+  "seeAll": "Ver mi ruta",
+  "edit": "Editar",
+  "done": "Listo",
+  "remove": "Quitar {segment}",
+  "localNote": "Guardada solo en este teléfono.",
+  "login": "Entra para tenerla en todos lados",
+  "emptyTitle": "Aún no tienes ruta",
+  "emptyText": "Abre una carretera y toca la ⭐ en los tramos que pasas todos los días.",
+  "emptyCta": "Elegir carretera",
+  "back": "Volver",
+  "metaTitle": "Mi ruta",
+  "loading": "Cargando tu ruta…"
+}

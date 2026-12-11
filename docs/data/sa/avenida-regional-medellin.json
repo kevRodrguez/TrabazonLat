@@ -1,0 +1,166 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways highway=trunk name~'Avenida Regional', calzada en un sentido, grafo dirigido + Dijkstra); consultado 2026-12-11. Simplificado con Douglas-Peucker. Nombres de tramos según referencias populares aproximadas. ODbL.",
+ "corridor": "avenida-regional-medellin",
+ "km": 7.6,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "El Poblado Sur – Avenida Calle 10",
+   "landmark": "Inicio al sur de la Calle 10",
+   "coords": [
+    [
+     -75.57967,
+     6.20005
+    ],
+    [
+     -75.57944,
+     6.20174
+    ],
+    [
+     -75.5792,
+     6.20343
+    ],
+    [
+     -75.57872,
+     6.2068
+    ],
+    [
+     -75.57824,
+     6.21018
+    ],
+    [
+     -75.57776,
+     6.21355
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Calle 10 – Industriales",
+   "landmark": "Zona de El Poblado",
+   "coords": [
+    [
+     -75.57776,
+     6.21355
+    ],
+    [
+     -75.57752,
+     6.21524
+    ],
+    [
+     -75.57729,
+     6.21692
+    ],
+    [
+     -75.57681,
+     6.2203
+    ],
+    [
+     -75.57633,
+     6.22367
+    ],
+    [
+     -75.57585,
+     6.22705
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Industriales – La Candelaria",
+   "landmark": "Paso por Industriales hacia el centro",
+   "coords": [
+    [
+     -75.57585,
+     6.22705
+    ],
+    [
+     -75.57514,
+     6.2321
+    ],
+    [
+     -75.57503,
+     6.23335
+    ],
+    [
+     -75.5752,
+     6.23409
+    ],
+    [
+     -75.57622,
+     6.23718
+    ],
+    [
+     -75.57724,
+     6.24028
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "La Candelaria – San Juan",
+   "landmark": "Centro, zona Alpujarra",
+   "coords": [
+    [
+     -75.57724,
+     6.24028
+    ],
+    [
+     -75.57776,
+     6.24188
+    ],
+    [
+     -75.57913,
+     6.2458
+    ],
+    [
+     -75.57967,
+     6.24761
+    ],
+    [
+     -75.57971,
+     6.24822
+    ],
+    [
+     -75.57945,
+     6.24898
+    ],
+    [
+     -75.57731,
+     6.25294
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "San Juan – Aranjuez",
+   "landmark": "Tramo final hacia Aranjuez y Parque Norte",
+   "coords": [
+    [
+     -75.57731,
+     6.25294
+    ],
+    [
+     -75.57644,
+     6.25455
+    ],
+    [
+     -75.57493,
+     6.25714
+    ],
+    [
+     -75.57343,
+     6.25973
+    ],
+    [
+     -75.57216,
+     6.26292
+    ],
+    [
+     -75.57152,
+     6.26523
+    ]
+   ]
+  }
+ ]
+}

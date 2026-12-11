@@ -1,0 +1,166 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways highway=trunk name~'Avenida Carrera 45 / Autopista Norte', calzada en un sentido, grafo dirigido + Dijkstra); consultado 2026-12-11. Simplificado con Douglas-Peucker. Nombres de tramos según referencias populares aproximadas. ODbL.",
+ "corridor": "autopista-norte-bogota",
+ "km": 7.8,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Calle 100 – Calle 116",
+   "landmark": "Inicio en la Calle 100, sentido norte",
+   "coords": [
+    [
+     -74.05689,
+     4.68741
+    ],
+    [
+     -74.05678,
+     4.68877
+    ],
+    [
+     -74.0564,
+     4.69101
+    ],
+    [
+     -74.05601,
+     4.69326
+    ],
+    [
+     -74.05524,
+     4.69775
+    ],
+    [
+     -74.05469,
+     4.70118
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Calle 116 – Calle 127",
+   "landmark": "Paso por la Calle 116 y el Centro Andino zona norte",
+   "coords": [
+    [
+     -74.05469,
+     4.70118
+    ],
+    [
+     -74.05426,
+     4.70388
+    ],
+    [
+     -74.05383,
+     4.70659
+    ],
+    [
+     -74.05324,
+     4.70992
+    ],
+    [
+     -74.05266,
+     4.71325
+    ],
+    [
+     -74.05239,
+     4.71494
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Calle 127 – Calle 147",
+   "landmark": "Entre la Calle 127 y la Calle 147",
+   "coords": [
+    [
+     -74.05239,
+     4.71494
+    ],
+    [
+     -74.05179,
+     4.71873
+    ],
+    [
+     -74.05136,
+     4.72091
+    ],
+    [
+     -74.05093,
+     4.72309
+    ],
+    [
+     -74.05076,
+     4.72475
+    ],
+    [
+     -74.05009,
+     4.7287
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Calle 147 – Calle 161",
+   "landmark": "Hacia Cedritos y la Calle 161",
+   "coords": [
+    [
+     -74.05009,
+     4.7287
+    ],
+    [
+     -74.0498,
+     4.73042
+    ],
+    [
+     -74.04951,
+     4.73214
+    ],
+    [
+     -74.04892,
+     4.73558
+    ],
+    [
+     -74.04834,
+     4.73901
+    ],
+    [
+     -74.04776,
+     4.74245
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Calle 161 – Calle 183",
+   "landmark": "Zona de Toberín hasta la Calle 183",
+   "coords": [
+    [
+     -74.04776,
+     4.74245
+    ],
+    [
+     -74.0472,
+     4.74573
+    ],
+    [
+     -74.0468,
+     4.74857
+    ],
+    [
+     -74.04664,
+     4.75102
+    ],
+    [
+     -74.04639,
+     4.75214
+    ],
+    [
+     -74.04585,
+     4.75371
+    ],
+    [
+     -74.04534,
+     4.75615
+    ]
+   ]
+  }
+ ]
+}

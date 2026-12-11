@@ -1,0 +1,181 @@
+{
+ "source": "APPROXIMATE, hand-traced. Overpass API was down/unreachable on 2026-12-10 (db errors, connection refused), so no OSM geometry was obtained. Waypoints placed from memory along the Carrefour Madrid - Route de l'Espoir axis (principal traffic node per GRET Atlas de Nouakchott); NOT verified against the real road. Replace with OSM data when Overpass recovers.",
+ "slug": "route-de-lespoir-nouakchott",
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Ksar - Carrefour Madrid",
+   "landmark": "Depuis le Ksar vers le n\u0153ud Carrefour Madrid",
+   "coords": [
+    [
+     -16.005,
+     18.096
+    ],
+    [
+     -16.00017,
+     18.09667
+    ],
+    [
+     -15.99533,
+     18.09733
+    ],
+    [
+     -15.9905,
+     18.098
+    ],
+    [
+     -15.98567,
+     18.09867
+    ],
+    [
+     -15.98083,
+     18.09933
+    ],
+    [
+     -15.976,
+     18.1
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Carrefour Madrid - March\u00e9 Capitale",
+   "landmark": "Sortie de l'autopont de Madrid",
+   "coords": [
+    [
+     -15.976,
+     18.1
+    ],
+    [
+     -15.974,
+     18.09933
+    ],
+    [
+     -15.972,
+     18.09867
+    ],
+    [
+     -15.97,
+     18.098
+    ],
+    [
+     -15.968,
+     18.09733
+    ],
+    [
+     -15.966,
+     18.09667
+    ],
+    [
+     -15.964,
+     18.096
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "March\u00e9 Capitale - Stade Olympique",
+   "landmark": "Travers\u00e9e du quartier du march\u00e9",
+   "coords": [
+    [
+     -15.964,
+     18.096
+    ],
+    [
+     -15.96167,
+     18.095
+    ],
+    [
+     -15.95933,
+     18.094
+    ],
+    [
+     -15.957,
+     18.093
+    ],
+    [
+     -15.95467,
+     18.092
+    ],
+    [
+     -15.95233,
+     18.091
+    ],
+    [
+     -15.95,
+     18.09
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Stade Olympique - Arafat",
+   "landmark": "Vers l'entr\u00e9e d'Arafat",
+   "coords": [
+    [
+     -15.95,
+     18.09
+    ],
+    [
+     -15.94767,
+     18.089
+    ],
+    [
+     -15.94533,
+     18.088
+    ],
+    [
+     -15.943,
+     18.087
+    ],
+    [
+     -15.94067,
+     18.086
+    ],
+    [
+     -15.93833,
+     18.085
+    ],
+    [
+     -15.936,
+     18.084
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Arafat - Toujounine",
+   "landmark": "Sortie est vers la Route de l'Espoir",
+   "coords": [
+    [
+     -15.936,
+     18.084
+    ],
+    [
+     -15.93333,
+     18.08333
+    ],
+    [
+     -15.93067,
+     18.08267
+    ],
+    [
+     -15.928,
+     18.082
+    ],
+    [
+     -15.92533,
+     18.08133
+    ],
+    [
+     -15.92267,
+     18.08067
+    ],
+    [
+     -15.92,
+     18.08
+    ]
+   ]
+  }
+ ]
+}

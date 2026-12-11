@@ -13,7 +13,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description: t("landing.meta.description"),
     alternates: { canonical: "/" },
     openGraph: { title, description: t("landing.meta.description"), url: "/", siteName: t("common.appName"), type: "website", locale: t("landing.meta.ogLocale") },
-    twitter: { card: "summary", title, description: t("landing.meta.description") },
+    twitter: { card: "summary_large_image", title, description: t("landing.meta.description") },
     other: { "content-language": locale },
   };
 }

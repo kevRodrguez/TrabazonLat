@@ -1,0 +1,169 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways highway=trunk ref=N-5 'Grand Trunk Road', eastbound carriageway, way ids 1029523671...283743268 ... queried 2026-12-10). Ways joined by directed shortest path and simplified with Douglas-Peucker; ODbL. Segment names/landmarks are NOT from OSM (Overpass went down before place lookup): placed by memory, approximate.",
+ "slug": "grand-trunk-road-peshawar",
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Tehkal - Charsadda Adda",
+   "landmark": "Entrada urbana de la GT Road por Tehkal (nombre aproximado)",
+   "coords": [
+    [
+     71.52118,
+     34.00837
+    ],
+    [
+     71.52638,
+     34.00694
+    ],
+    [
+     71.53395,
+     34.00665
+    ],
+    [
+     71.53506,
+     34.00624
+    ],
+    [
+     71.53764,
+     34.00923
+    ],
+    [
+     71.539,
+     34.01029
+    ],
+    [
+     71.54095,
+     34.0133
+    ],
+    [
+     71.54255,
+     34.01395
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Charsadda Adda - Hashtnagri",
+   "landmark": "Paso por el adda de buses de Charsadda",
+   "coords": [
+    [
+     71.54255,
+     34.01395
+    ],
+    [
+     71.54776,
+     34.01433
+    ],
+    [
+     71.5545,
+     34.01468
+    ],
+    [
+     71.55781,
+     34.01468
+    ],
+    [
+     71.56388,
+     34.01462
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Hashtnagri - Lahori Gate",
+   "landmark": "Cruce con Hashtnagri Gate Road, junto a la ciudad vieja",
+   "coords": [
+    [
+     71.56388,
+     34.01462
+    ],
+    [
+     71.56938,
+     34.01455
+    ],
+    [
+     71.57155,
+     34.01458
+    ],
+    [
+     71.57495,
+     34.0147
+    ],
+    [
+     71.57556,
+     34.0148
+    ],
+    [
+     71.57928,
+     34.015
+    ],
+    [
+     71.58067,
+     34.01512
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Lahori Gate - Gulbahar",
+   "landmark": "De Lahori Gate hacia Gulbahar",
+   "coords": [
+    [
+     71.58067,
+     34.01512
+    ],
+    [
+     71.58377,
+     34.01535
+    ],
+    [
+     71.58741,
+     34.01556
+    ],
+    [
+     71.59501,
+     34.01589
+    ],
+    [
+     71.59699,
+     34.0159
+    ],
+    [
+     71.60034,
+     34.01608
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Gulbahar - Faqirabad",
+   "landmark": "Salida urbana hacia Faqirabad y Pabbi",
+   "coords": [
+    [
+     71.60034,
+     34.01608
+    ],
+    [
+     71.60897,
+     34.01653
+    ],
+    [
+     71.61169,
+     34.0166
+    ],
+    [
+     71.61274,
+     34.01666
+    ],
+    [
+     71.61342,
+     34.01675
+    ],
+    [
+     71.6171,
+     34.01693
+    ]
+   ]
+  }
+ ]
+}
